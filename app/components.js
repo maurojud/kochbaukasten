@@ -1,0 +1,2 @@
+export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function foodCard(f,fav){return `<article class="food"><span class="tag">${esc(f.category)}</span><h3>${esc(f.name)}</h3><p>${esc(f.ingredients)}</p><small class="muted">${f.nutrition?`ca. ${Math.round(f.nutrition.reduce((s,v,i)=>s+v*[4,4,9,2][i],0))} kcal / 100 g`:'Nährwerte noch offen'}</small><div class="actions"><button data-fav="${f.id}" aria-label="Favorit">${fav?'★':'☆'}</button><button data-add="${f.id}">+ Menü</button></div></article>`}

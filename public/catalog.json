@@ -1,0 +1,6013 @@
+[
+  {
+    "id": 1,
+    "name": "Ofenkartoffeln",
+    "ingredients": "Kartoffeln, Öl",
+    "category": "Kartoffeln",
+    "portion": 250,
+    "nutrition": [
+      16.8,
+      2.2,
+      4.1,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        280
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 2,
+    "name": "Kartoffel-Wedges",
+    "ingredients": "Kartoffeln, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      20.2,
+      2.7,
+      5.1,
+      2.7
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        270
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 3,
+    "name": "Bratkartoffeln",
+    "ingredients": "Kartoffeln, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      20.2,
+      2.7,
+      6.1,
+      2.7
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        270
+      ],
+      [
+        "Öl",
+        12
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 4,
+    "name": "Salzkartoffeln",
+    "ingredients": "Kartoffeln",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      15.4,
+      2.0,
+      0.1,
+      2.0
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        205
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 5,
+    "name": "Quetschkartoffeln",
+    "ingredients": "Kartoffeln, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      20.2,
+      2.7,
+      5.1,
+      2.7
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        270
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 6,
+    "name": "Kartoffelstock",
+    "ingredients": "Kartoffeln, Milch, Butter",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      15.5,
+      2.8,
+      5.1,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        190
+      ],
+      [
+        "Milch",
+        50
+      ],
+      [
+        "Butter",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 7,
+    "name": "Rösti",
+    "ingredients": "Kartoffeln, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      17.2,
+      2.3,
+      7.6,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        230
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 8,
+    "name": "Kartoffelgratin",
+    "ingredients": "Kartoffeln, Rahm, Käse",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      14.2,
+      5.7,
+      11.3,
+      1.8
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        180
+      ],
+      [
+        "Rahm",
+        50
+      ],
+      [
+        "Käse",
+        25
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 9,
+    "name": "Fächerkartoffeln",
+    "ingredients": "Kartoffeln, Butter",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      19.5,
+      2.6,
+      5.0,
+      2.6
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        260
+      ],
+      [
+        "Butter",
+        12
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 10,
+    "name": "Kartoffeltätschli",
+    "ingredients": "Kartoffeln, Eier, Mehl, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      22.4,
+      5.5,
+      6.1,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        180
+      ],
+      [
+        "Eier",
+        35
+      ],
+      [
+        "Mehl",
+        25
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 11,
+    "name": "Gnocchi",
+    "ingredients": "Kartoffeln, Mehl, Eier",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      35.8,
+      6.3,
+      1.5,
+      2.5
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        150
+      ],
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Eier",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 12,
+    "name": "Schupfnudeln",
+    "ingredients": "Kartoffeln, Mehl, Eier, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      30.6,
+      5.8,
+      4.1,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        150
+      ],
+      [
+        "Mehl",
+        55
+      ],
+      [
+        "Eier",
+        20
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 13,
+    "name": "Kroketten",
+    "ingredients": "Kartoffeln, Eier, Paniermehl, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      21.9,
+      5.1,
+      7.9,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        150
+      ],
+      [
+        "Eier",
+        30
+      ],
+      [
+        "Paniermehl",
+        30
+      ],
+      [
+        "Öl",
+        12
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 14,
+    "name": "Kartoffelknödel",
+    "ingredients": "Kartoffeln, Kartoffelstärke",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      25.2,
+      1.7,
+      0.1,
+      1.7
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        170
+      ],
+      [
+        "Kartoffelstärke",
+        30
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 15,
+    "name": "Herzoginkartoffeln",
+    "ingredients": "Kartoffeln, Eigelb, Butter",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      13.6,
+      3.5,
+      9.2,
+      1.8
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        180
+      ],
+      [
+        "Eigelb",
+        20
+      ],
+      [
+        "Butter",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 16,
+    "name": "Kartoffelwaffeln",
+    "ingredients": "Kartoffeln, Mehl, Eier, Öl",
+    "category": "Kartoffeln",
+    "portion": 200,
+    "nutrition": [
+      26.2,
+      6.4,
+      5.0,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        160
+      ],
+      [
+        "Mehl",
+        40
+      ],
+      [
+        "Eier",
+        40
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 17,
+    "name": "Spätzli",
+    "ingredients": "Mehl, Eier, Milch",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      25.4,
+      7.0,
+      3.2,
+      1.1
+    ],
+    "variants": {
+      "Weissmehl": [
+        25.4,
+        7.0,
+        3.2,
+        1.1
+      ],
+      "Halbweissmehl": [
+        24.8,
+        7.1,
+        3.2,
+        1.6
+      ],
+      "Ruchmehl": [
+        24.1,
+        7.3,
+        3.2,
+        2.5
+      ],
+      "Vollkornmehl": [
+        21.9,
+        7.7,
+        3.4,
+        3.9
+      ]
+    },
+    "recipe": [
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Eier",
+        40
+      ],
+      [
+        "Milch",
+        30
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 18,
+    "name": "Knöpfli",
+    "ingredients": "Mehl, Eier, Milch",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      25.4,
+      7.0,
+      3.2,
+      1.1
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Eier",
+        40
+      ],
+      [
+        "Milch",
+        30
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 19,
+    "name": "Tagliatelle",
+    "ingredients": "Mehl, Eier",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      31.7,
+      7.9,
+      3.1,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        90
+      ],
+      [
+        "Eier",
+        45
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 20,
+    "name": "Pappardelle",
+    "ingredients": "Mehl, Eier",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      31.7,
+      7.9,
+      3.1,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        90
+      ],
+      [
+        "Eier",
+        45
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 21,
+    "name": "Ravioli",
+    "ingredients": "Mehl, Eier, Ricotta",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      24.0,
+      9.0,
+      7.0,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Eier",
+        35
+      ],
+      [
+        "Ricotta",
+        70
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 22,
+    "name": "Tortellini",
+    "ingredients": "Mehl, Eier, Ricotta",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      24.0,
+      9.0,
+      7.0,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Eier",
+        35
+      ],
+      [
+        "Ricotta",
+        70
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 23,
+    "name": "Lasagneblätter",
+    "ingredients": "Mehl, Eier",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      31.7,
+      7.9,
+      3.1,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        90
+      ],
+      [
+        "Eier",
+        45
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 24,
+    "name": "Ricotta-Gnocchi",
+    "ingredients": "Ricotta, Mehl, Eier, Parmesan",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      17.7,
+      11.9,
+      11.7,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Ricotta",
+        120
+      ],
+      [
+        "Mehl",
+        45
+      ],
+      [
+        "Eier",
+        25
+      ],
+      [
+        "Parmesan",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 25,
+    "name": "Semmelknödel",
+    "ingredients": "Altes Brot, Milch, Eier",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      21.4,
+      7.6,
+      4.6,
+      1.6
+    ],
+    "recipe": [
+      [
+        "Altes Brot",
+        80
+      ],
+      [
+        "Milch",
+        80
+      ],
+      [
+        "Eier",
+        40
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 26,
+    "name": "Serviettenknödel",
+    "ingredients": "Altes Brot, Milch, Eier",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      21.4,
+      7.6,
+      4.6,
+      1.6
+    ],
+    "recipe": [
+      [
+        "Altes Brot",
+        80
+      ],
+      [
+        "Milch",
+        80
+      ],
+      [
+        "Eier",
+        40
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 27,
+    "name": "Maultaschen",
+    "ingredients": "Mehl, Eier, Spinat, Hackfleisch",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      23.4,
+      11.8,
+      6.6,
+      1.5
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Eier",
+        35
+      ],
+      [
+        "Spinat",
+        50
+      ],
+      [
+        "Hackfleisch",
+        55
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 28,
+    "name": "Gyoza",
+    "ingredients": "Mehl, Kohl, Hackfleisch, Öl",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      22.4,
+      10.3,
+      8.1,
+      1.6
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        60
+      ],
+      [
+        "Kohl",
+        70
+      ],
+      [
+        "Hackfleisch",
+        65
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 29,
+    "name": "Quark-Schupfnudeln",
+    "ingredients": "Quark, Mehl, Eier",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "portion": 200,
+    "nutrition": [
+      26.7,
+      12.1,
+      3.5,
+      1.1
+    ],
+    "recipe": [
+      [
+        "Quark",
+        100
+      ],
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Eier",
+        35
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 30,
+    "name": "Pizzateig",
+    "ingredients": "Mehl, Hefe, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      5.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Öl",
+        4
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 31,
+    "name": "Flammkuchenteig",
+    "ingredients": "Mehl, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.5,
+      8.2,
+      6.5,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 32,
+    "name": "Focaccia",
+    "ingredients": "Mehl, Hefe, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      13.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Öl",
+        12
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 33,
+    "name": "Fladenbrot",
+    "ingredients": "Mehl, Hefe, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      5.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Öl",
+        4
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 34,
+    "name": "Naan",
+    "ingredients": "Mehl, Joghurt, Hefe, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      50.4,
+      8.9,
+      7.3,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Joghurt",
+        25
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 35,
+    "name": "Pitabrot",
+    "ingredients": "Mehl, Hefe",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      1.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 36,
+    "name": "Weizentortillas",
+    "ingredients": "Mehl, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.5,
+      8.2,
+      8.5,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Öl",
+        7
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 37,
+    "name": "Burgerbrötchen",
+    "ingredients": "Mehl, Hefe, Milch, Butter, Eier",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      46.8,
+      9.3,
+      9.6,
+      2.0
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Milch",
+        20
+      ],
+      [
+        "Butter",
+        8
+      ],
+      [
+        "Eier",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 38,
+    "name": "Baguette",
+    "ingredients": "Mehl, Hefe",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      1.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 39,
+    "name": "Ciabatta",
+    "ingredients": "Mehl, Hefe, Öl",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      4.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Öl",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 40,
+    "name": "Zopf",
+    "ingredients": "Mehl, Milch, Butter, Hefe, Eier",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      47.1,
+      9.5,
+      11.4,
+      2.0
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Milch",
+        25
+      ],
+      [
+        "Butter",
+        10
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Eier",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 41,
+    "name": "Laugenbrötchen",
+    "ingredients": "Mehl, Hefe, Natron",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      52.7,
+      8.4,
+      1.5,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Natron",
+        2
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 42,
+    "name": "Wähenboden",
+    "ingredients": "Mehl, Butter",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      45.7,
+      7.4,
+      30.0,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Butter",
+        35
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 43,
+    "name": "Blätterteig",
+    "ingredients": "Mehl, Butter",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      38.8,
+      6.4,
+      38.0,
+      1.6
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        55
+      ],
+      [
+        "Butter",
+        45
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 44,
+    "name": "Pideteig",
+    "ingredients": "Mehl, Hefe, Joghurt",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      50.2,
+      8.7,
+      2.1,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Hefe",
+        2
+      ],
+      [
+        "Joghurt",
+        20
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 45,
+    "name": "Bagels",
+    "ingredients": "Mehl, Hefe",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      56.2,
+      9.0,
+      1.6,
+      2.5
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        80
+      ],
+      [
+        "Hefe",
+        2
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 46,
+    "name": "English Muffins",
+    "ingredients": "Mehl, Milch, Hefe",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      50.7,
+      8.9,
+      2.5,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        70
+      ],
+      [
+        "Milch",
+        30
+      ],
+      [
+        "Hefe",
+        2
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 47,
+    "name": "Knoblauchbrot",
+    "ingredients": "Brot, Butter, Knoblauch",
+    "category": "Brot und Teige",
+    "portion": 100,
+    "nutrition": [
+      41.7,
+      7.9,
+      14.9,
+      3.5
+    ],
+    "recipe": [
+      [
+        "Brot",
+        85
+      ],
+      [
+        "Butter",
+        15
+      ],
+      [
+        "Knoblauch",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 48,
+    "name": "Crêpes",
+    "ingredients": "Mehl, Milch, Eier, Öl",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      22.0,
+      8.0,
+      7.3,
+      0.8
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        55
+      ],
+      [
+        "Milch",
+        100
+      ],
+      [
+        "Eier",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 49,
+    "name": "Herzhafte Pfannkuchen",
+    "ingredients": "Mehl, Milch, Eier, Öl",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      22.0,
+      8.0,
+      7.3,
+      0.8
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        55
+      ],
+      [
+        "Milch",
+        100
+      ],
+      [
+        "Eier",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 50,
+    "name": "Galettes",
+    "ingredients": "Buchweizenmehl, Öl",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      22.8,
+      4.2,
+      3.5,
+      3.5
+    ],
+    "recipe": [
+      [
+        "Buchweizenmehl",
+        70
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 51,
+    "name": "Herzhafte Waffeln",
+    "ingredients": "Mehl, Milch, Eier, Butter",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      24.6,
+      7.3,
+      9.9,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Milch",
+        65
+      ],
+      [
+        "Eier",
+        40
+      ],
+      [
+        "Butter",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 52,
+    "name": "Omelette",
+    "ingredients": "Eier, Öl",
+    "category": "Eier und Mehl",
+    "portion": 120,
+    "nutrition": [
+      1.2,
+      16.2,
+      16.7,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Eier",
+        150
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 53,
+    "name": "Frittata",
+    "ingredients": "Eier, Gemüse, Öl",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      2.4,
+      9.7,
+      9.6,
+      0.8
+    ],
+    "recipe": [
+      [
+        "Eier",
+        140
+      ],
+      [
+        "Gemüse",
+        85
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 54,
+    "name": "Eierstich",
+    "ingredients": "Eier, Milch",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      3.0,
+      8.8,
+      7.2,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Eier",
+        110
+      ],
+      [
+        "Milch",
+        100
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 55,
+    "name": "Yorkshire Pudding",
+    "ingredients": "Mehl, Milch, Eier, Öl",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      25.3,
+      9.0,
+      9.2,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        65
+      ],
+      [
+        "Milch",
+        90
+      ],
+      [
+        "Eier",
+        60
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 56,
+    "name": "Herzhafte Muffins",
+    "ingredients": "Mehl, Eier, Milch, Käse, Backpulver",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      27.9,
+      12.7,
+      9.2,
+      1.1
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Eier",
+        45
+      ],
+      [
+        "Milch",
+        55
+      ],
+      [
+        "Käse",
+        35
+      ],
+      [
+        "Backpulver",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 57,
+    "name": "Käse-Soufflé",
+    "ingredients": "Eier, Käse, Milch, Butter, Mehl",
+    "category": "Eier und Mehl",
+    "portion": 200,
+    "nutrition": [
+      7.3,
+      13.2,
+      16.1,
+      0.2
+    ],
+    "recipe": [
+      [
+        "Eier",
+        80
+      ],
+      [
+        "Käse",
+        45
+      ],
+      [
+        "Milch",
+        65
+      ],
+      [
+        "Butter",
+        10
+      ],
+      [
+        "Mehl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 58,
+    "name": "Risotto-Grundmasse",
+    "ingredients": "Risottoreis (trocken), Bouillon, Parmesan, Butter",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      25.4,
+      4.7,
+      4.5,
+      0.4
+    ],
+    "recipe": [
+      [
+        "Risottoreis (trocken)",
+        65
+      ],
+      [
+        "Bouillon",
+        150
+      ],
+      [
+        "Parmesan",
+        15
+      ],
+      [
+        "Butter",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 59,
+    "name": "Gebratener Reis",
+    "ingredients": "Reis (trocken), Eier, Öl",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      25.6,
+      5.2,
+      6.5,
+      0.4
+    ],
+    "recipe": [
+      [
+        "Reis (trocken)",
+        65
+      ],
+      [
+        "Eier",
+        45
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 60,
+    "name": "Arancini",
+    "ingredients": "Risottoreis (trocken), Mozzarella, Paniermehl, Eier, Öl",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      28.8,
+      7.8,
+      10.0,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Risottoreis (trocken)",
+        55
+      ],
+      [
+        "Mozzarella",
+        35
+      ],
+      [
+        "Paniermehl",
+        20
+      ],
+      [
+        "Eier",
+        25
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 61,
+    "name": "Reistätschli",
+    "ingredients": "Reis (trocken), Eier, Käse, Öl",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      21.6,
+      7.9,
+      8.5,
+      0.4
+    ],
+    "recipe": [
+      [
+        "Reis (trocken)",
+        55
+      ],
+      [
+        "Eier",
+        40
+      ],
+      [
+        "Käse",
+        25
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 62,
+    "name": "Pilaw",
+    "ingredients": "Reis (trocken), Bouillon, Zwiebeln, Öl",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      26.2,
+      2.4,
+      2.8,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Reis (trocken)",
+        65
+      ],
+      [
+        "Bouillon",
+        150
+      ],
+      [
+        "Zwiebeln",
+        25
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 63,
+    "name": "Gebratene Polentaschnitten",
+    "ingredients": "Polenta (trocken), Bouillon, Butter",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      22.2,
+      2.4,
+      4.5,
+      1.2
+    ],
+    "recipe": [
+      [
+        "Polenta (trocken)",
+        60
+      ],
+      [
+        "Bouillon",
+        160
+      ],
+      [
+        "Butter",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 64,
+    "name": "Cremige Polenta",
+    "ingredients": "Polenta (trocken), Milch, Butter",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      22.9,
+      3.9,
+      6.3,
+      1.1
+    ],
+    "recipe": [
+      [
+        "Polenta (trocken)",
+        55
+      ],
+      [
+        "Milch",
+        100
+      ],
+      [
+        "Butter",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 65,
+    "name": "Gerstenrisotto",
+    "ingredients": "Rollgerste (trocken), Bouillon, Parmesan",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      21.1,
+      5.7,
+      2.8,
+      3.2
+    ],
+    "recipe": [
+      [
+        "Rollgerste (trocken)",
+        65
+      ],
+      [
+        "Bouillon",
+        150
+      ],
+      [
+        "Parmesan",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 66,
+    "name": "Couscous-Tätschli",
+    "ingredients": "Couscous (trocken), Eier, Öl",
+    "category": "Reis und Getreide",
+    "portion": 200,
+    "nutrition": [
+      20.0,
+      5.9,
+      4.9,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Couscous (trocken)",
+        55
+      ],
+      [
+        "Eier",
+        40
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 67,
+    "name": "Ofengemüse",
+    "ingredients": "Saisonales Gemüse, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      4.8,
+      1.8,
+      5.7,
+      2.4
+    ],
+    "recipe": [
+      [
+        "Saisonales Gemüse",
+        180
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 68,
+    "name": "Gemüsegratin",
+    "ingredients": "Gemüse, Rahm, Käse",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      4.1,
+      5.3,
+      10.3,
+      1.7
+    ],
+    "recipe": [
+      [
+        "Gemüse",
+        130
+      ],
+      [
+        "Rahm",
+        30
+      ],
+      [
+        "Käse",
+        20
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 69,
+    "name": "Gemüsetätschli",
+    "ingredients": "Gemüse, Eier, Mehl, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      15.1,
+      6.1,
+      6.2,
+      2.1
+    ],
+    "recipe": [
+      [
+        "Gemüse",
+        120
+      ],
+      [
+        "Eier",
+        35
+      ],
+      [
+        "Mehl",
+        25
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 70,
+    "name": "Zucchetti-Puffer",
+    "ingredients": "Zucchetti, Eier, Mehl, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      13.6,
+      5.9,
+      7.6,
+      1.5
+    ],
+    "recipe": [
+      [
+        "Zucchetti",
+        130
+      ],
+      [
+        "Eier",
+        35
+      ],
+      [
+        "Mehl",
+        25
+      ],
+      [
+        "Öl",
+        7
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 71,
+    "name": "Blumenkohlschnitzel",
+    "ingredients": "Blumenkohl, Eier, Paniermehl, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      14.5,
+      6.2,
+      7.9,
+      2.7
+    ],
+    "recipe": [
+      [
+        "Blumenkohl",
+        130
+      ],
+      [
+        "Eier",
+        30
+      ],
+      [
+        "Paniermehl",
+        25
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 72,
+    "name": "Sellerieschnitzel",
+    "ingredients": "Knollensellerie, Eier, Paniermehl, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      15.3,
+      5.7,
+      7.9,
+      4.0
+    ],
+    "recipe": [
+      [
+        "Knollensellerie",
+        130
+      ],
+      [
+        "Eier",
+        30
+      ],
+      [
+        "Paniermehl",
+        25
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 73,
+    "name": "Panierte Auberginen",
+    "ingredients": "Auberginen, Eier, Paniermehl, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      14.5,
+      5.3,
+      9.2,
+      3.1
+    ],
+    "recipe": [
+      [
+        "Auberginen",
+        130
+      ],
+      [
+        "Eier",
+        30
+      ],
+      [
+        "Paniermehl",
+        25
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 74,
+    "name": "Gefüllte Peperoni",
+    "ingredients": "Peperoni, Reis (trocken), Hackfleisch, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      16.3,
+      8.5,
+      8.7,
+      1.5
+    ],
+    "recipe": [
+      [
+        "Peperoni",
+        100
+      ],
+      [
+        "Reis (trocken)",
+        25
+      ],
+      [
+        "Hackfleisch",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 75,
+    "name": "Gefüllte Zucchetti",
+    "ingredients": "Zucchetti, Reis (trocken), Hackfleisch, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      14.3,
+      8.6,
+      8.7,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Zucchetti",
+        100
+      ],
+      [
+        "Reis (trocken)",
+        25
+      ],
+      [
+        "Hackfleisch",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 76,
+    "name": "Falafel",
+    "ingredients": "Kichererbsen (trocken), Zwiebeln, Petersilie, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 120,
+    "nutrition": [
+      21.9,
+      10.8,
+      11.9,
+      7.3
+    ],
+    "recipe": [
+      [
+        "Kichererbsen (trocken)",
+        55
+      ],
+      [
+        "Zwiebeln",
+        20
+      ],
+      [
+        "Petersilie",
+        5
+      ],
+      [
+        "Öl",
+        12
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 77,
+    "name": "Linsentätschli",
+    "ingredients": "Linsen (trocken), Eier, Haferflocken, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      22.8,
+      11.5,
+      7.4,
+      4.6
+    ],
+    "recipe": [
+      [
+        "Linsen (trocken)",
+        45
+      ],
+      [
+        "Eier",
+        30
+      ],
+      [
+        "Haferflocken",
+        20
+      ],
+      [
+        "Öl",
+        6
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 78,
+    "name": "Bohnenburger",
+    "ingredients": "Bohnen (trocken), Haferflocken, Zwiebeln, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      24.6,
+      8.9,
+      5.6,
+      6.7
+    ],
+    "recipe": [
+      [
+        "Bohnen (trocken)",
+        45
+      ],
+      [
+        "Haferflocken",
+        25
+      ],
+      [
+        "Zwiebeln",
+        20
+      ],
+      [
+        "Öl",
+        6
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 79,
+    "name": "Gemüse-Rösti",
+    "ingredients": "Kartoffeln, Rüebli, Zucchetti, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      12.4,
+      1.9,
+      5.5,
+      2.4
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        100
+      ],
+      [
+        "Rüebli",
+        40
+      ],
+      [
+        "Zucchetti",
+        40
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 80,
+    "name": "Okonomiyaki",
+    "ingredients": "Weisskohl, Mehl, Eier, Öl",
+    "category": "Gemüse und Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      21.6,
+      7.8,
+      7.7,
+      2.1
+    ],
+    "recipe": [
+      [
+        "Weisskohl",
+        100
+      ],
+      [
+        "Mehl",
+        40
+      ],
+      [
+        "Eier",
+        45
+      ],
+      [
+        "Öl",
+        6
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 81,
+    "name": "Hacktätschli",
+    "ingredients": "Hackfleisch, Eier, Brot, Zwiebeln, Öl",
+    "category": "Fleisch",
+    "portion": 120,
+    "nutrition": [
+      7.0,
+      22.9,
+      20.8,
+      0.8
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        120
+      ],
+      [
+        "Eier",
+        15
+      ],
+      [
+        "Brot",
+        15
+      ],
+      [
+        "Zwiebeln",
+        15
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 82,
+    "name": "Fleischbällchen",
+    "ingredients": "Hackfleisch, Eier, Paniermehl, Öl",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      7.1,
+      20.2,
+      17.9,
+      0.3
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        130
+      ],
+      [
+        "Eier",
+        20
+      ],
+      [
+        "Paniermehl",
+        15
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 83,
+    "name": "Burger-Patties",
+    "ingredients": "Hackfleisch",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      0.0,
+      24.0,
+      18.0,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        180
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 84,
+    "name": "Paniertes Schnitzel",
+    "ingredients": "Fleisch, Eier, Mehl, Paniermehl, Öl",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      14.1,
+      21.3,
+      20.1,
+      0.6
+    ],
+    "recipe": [
+      [
+        "Fleisch",
+        130
+      ],
+      [
+        "Eier",
+        20
+      ],
+      [
+        "Mehl",
+        10
+      ],
+      [
+        "Paniermehl",
+        20
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 85,
+    "name": "Poulet-Nuggets",
+    "ingredients": "Poulet, Eier, Mehl, Paniermehl, Öl",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      14.1,
+      23.0,
+      11.4,
+      0.6
+    ],
+    "recipe": [
+      [
+        "Poulet",
+        130
+      ],
+      [
+        "Eier",
+        20
+      ],
+      [
+        "Mehl",
+        10
+      ],
+      [
+        "Paniermehl",
+        20
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 86,
+    "name": "Cordon bleu",
+    "ingredients": "Fleisch, Schinken, Käse, Eier, Mehl, Paniermehl, Öl",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      11.9,
+      23.6,
+      22.3,
+      0.5
+    ],
+    "recipe": [
+      [
+        "Fleisch",
+        100
+      ],
+      [
+        "Schinken",
+        20
+      ],
+      [
+        "Käse",
+        25
+      ],
+      [
+        "Eier",
+        15
+      ],
+      [
+        "Mehl",
+        10
+      ],
+      [
+        "Paniermehl",
+        15
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 87,
+    "name": "Pulled Chicken",
+    "ingredients": "Poulet, Öl",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      0.0,
+      27.9,
+      9.7,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Poulet",
+        190
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 88,
+    "name": "Pulled Pork",
+    "ingredients": "Schweineschulter",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      0.0,
+      24.0,
+      26.7,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Schweineschulter",
+        200
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 89,
+    "name": "Hackbraten",
+    "ingredients": "Hackfleisch, Eier, Brot, Zwiebeln",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      7.5,
+      19.1,
+      13.7,
+      0.8
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        120
+      ],
+      [
+        "Eier",
+        20
+      ],
+      [
+        "Brot",
+        20
+      ],
+      [
+        "Zwiebeln",
+        20
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 90,
+    "name": "Köfte",
+    "ingredients": "Hackfleisch, Zwiebeln, Petersilie, Öl",
+    "category": "Fleisch",
+    "portion": 150,
+    "nutrition": [
+      1.3,
+      20.3,
+      18.4,
+      0.4
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        150
+      ],
+      [
+        "Zwiebeln",
+        25
+      ],
+      [
+        "Petersilie",
+        5
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 91,
+    "name": "Tomatensauce",
+    "ingredients": "Tomaten, Zwiebeln, Knoblauch, Öl",
+    "category": "Saucen und Aufstriche",
+    "portion": 80,
+    "nutrition": [
+      5.7,
+      1.6,
+      5.2,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Tomaten",
+        100
+      ],
+      [
+        "Zwiebeln",
+        10
+      ],
+      [
+        "Knoblauch",
+        3
+      ],
+      [
+        "Öl",
+        4
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 92,
+    "name": "Rahmsauce",
+    "ingredients": "Rahm, Bouillon",
+    "category": "Saucen und Aufstriche",
+    "portion": 50,
+    "nutrition": [
+      2.4,
+      1.6,
+      24.0,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Rahm",
+        40
+      ],
+      [
+        "Bouillon",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 93,
+    "name": "Pilzrahmsauce",
+    "ingredients": "Pilze, Rahm, Zwiebeln, Öl",
+    "category": "Saucen und Aufstriche",
+    "portion": 80,
+    "nutrition": [
+      3.2,
+      2.5,
+      17.0,
+      0.8
+    ],
+    "recipe": [
+      [
+        "Pilze",
+        40
+      ],
+      [
+        "Rahm",
+        35
+      ],
+      [
+        "Zwiebeln",
+        10
+      ],
+      [
+        "Öl",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 94,
+    "name": "Béchamelsauce",
+    "ingredients": "Milch, Butter, Mehl",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      10.5,
+      4.1,
+      10.2,
+      0.2
+    ],
+    "recipe": [
+      [
+        "Milch",
+        55
+      ],
+      [
+        "Butter",
+        5
+      ],
+      [
+        "Mehl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 95,
+    "name": "Käsesauce",
+    "ingredients": "Milch, Butter, Mehl, Käse",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      9.2,
+      10.0,
+      16.8,
+      0.2
+    ],
+    "recipe": [
+      [
+        "Milch",
+        40
+      ],
+      [
+        "Butter",
+        5
+      ],
+      [
+        "Mehl",
+        5
+      ],
+      [
+        "Käse",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 96,
+    "name": "Bratensauce",
+    "ingredients": "Bouillon, Zwiebeln, Butter, Mehl",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      6.5,
+      1.0,
+      7.0,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Bouillon",
+        65
+      ],
+      [
+        "Zwiebeln",
+        15
+      ],
+      [
+        "Butter",
+        5
+      ],
+      [
+        "Mehl",
+        4
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 97,
+    "name": "Zwiebelrahmsauce",
+    "ingredients": "Zwiebeln, Rahm",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      5.5,
+      1.8,
+      20.0,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Rahm",
+        40
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 98,
+    "name": "Weissweinsauce",
+    "ingredients": "Weisswein, Rahm, Schalotten",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      4.2,
+      1.5,
+      20.0,
+      0.3
+    ],
+    "recipe": [
+      [
+        "Weisswein",
+        30
+      ],
+      [
+        "Rahm",
+        40
+      ],
+      [
+        "Schalotten",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 99,
+    "name": "Zitronenbuttersauce",
+    "ingredients": "Zitrone, Butter",
+    "category": "Saucen und Aufstriche",
+    "portion": 20,
+    "nutrition": [
+      1.3,
+      0.7,
+      68.5,
+      0.3
+    ],
+    "recipe": [
+      [
+        "Zitrone",
+        3.3
+      ],
+      [
+        "Butter",
+        16.7
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 100,
+    "name": "Sauce Hollandaise",
+    "ingredients": "Eigelb, Butter, Zitrone",
+    "category": "Saucen und Aufstriche",
+    "portion": 20,
+    "nutrition": [
+      1.1,
+      4.6,
+      69.0,
+      0.2
+    ],
+    "recipe": [
+      [
+        "Eigelb",
+        5.0
+      ],
+      [
+        "Butter",
+        15.0
+      ],
+      [
+        "Zitrone",
+        1.7
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 101,
+    "name": "Pesto",
+    "ingredients": "Basilikum, Parmesan, Pinienkerne, Knoblauch, Öl",
+    "category": "Saucen und Aufstriche",
+    "portion": 25,
+    "nutrition": [
+      3.2,
+      9.5,
+      56.9,
+      1.3
+    ],
+    "recipe": [
+      [
+        "Basilikum",
+        5
+      ],
+      [
+        "Parmesan",
+        5
+      ],
+      [
+        "Pinienkerne",
+        4
+      ],
+      [
+        "Knoblauch",
+        1
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 102,
+    "name": "Kräuterbutter",
+    "ingredients": "Butter, frische Kräuter",
+    "category": "Saucen und Aufstriche",
+    "portion": 20,
+    "nutrition": [
+      0.8,
+      0.9,
+      75.1,
+      0.3
+    ],
+    "recipe": [
+      [
+        "Butter",
+        18.3
+      ],
+      [
+        "frische Kräuter",
+        1.7
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 103,
+    "name": "Joghurtsauce",
+    "ingredients": "Joghurt, Knoblauch, Zitrone",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      5.8,
+      3.9,
+      3.2,
+      0.2
+    ],
+    "recipe": [
+      [
+        "Joghurt",
+        55
+      ],
+      [
+        "Knoblauch",
+        2
+      ],
+      [
+        "Zitrone",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 104,
+    "name": "Tzatziki",
+    "ingredients": "Joghurt, Gurke, Knoblauch",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      4.9,
+      3.1,
+      2.4,
+      0.3
+    ],
+    "recipe": [
+      [
+        "Joghurt",
+        40
+      ],
+      [
+        "Gurke",
+        20
+      ],
+      [
+        "Knoblauch",
+        2
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 105,
+    "name": "Currysauce",
+    "ingredients": "Kokosmilch, Currypaste",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      3.4,
+      2.4,
+      18.2,
+      0.1
+    ],
+    "recipe": [
+      [
+        "Kokosmilch",
+        60
+      ],
+      [
+        "Currypaste",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 106,
+    "name": "Erdnusssauce",
+    "ingredients": "Erdnussbutter, Kokosmilch, Sojasauce",
+    "category": "Saucen und Aufstriche",
+    "portion": 60,
+    "nutrition": [
+      6.3,
+      10.3,
+      28.7,
+      2.3
+    ],
+    "recipe": [
+      [
+        "Erdnussbutter",
+        20
+      ],
+      [
+        "Kokosmilch",
+        40
+      ],
+      [
+        "Sojasauce",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 107,
+    "name": "Hummus",
+    "ingredients": "Kichererbsen (trocken), Tahini, Zitrone, Knoblauch, Öl",
+    "category": "Saucen und Aufstriche",
+    "portion": 50,
+    "nutrition": [
+      21.6,
+      12.9,
+      18.4,
+      8.1
+    ],
+    "recipe": [
+      [
+        "Kichererbsen (trocken)",
+        20
+      ],
+      [
+        "Tahini",
+        10
+      ],
+      [
+        "Zitrone",
+        5
+      ],
+      [
+        "Knoblauch",
+        2
+      ],
+      [
+        "Öl",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 108,
+    "name": "Rösti mit Spiegelei und Spinat",
+    "ingredients": "Kartoffeln, Eier, Spinat, Öl",
+    "category": "Schweizer Küche",
+    "portion": 450,
+    "nutrition": [
+      8.6,
+      4.6,
+      5.7,
+      1.7
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        230
+      ],
+      [
+        "Eier",
+        100
+      ],
+      [
+        "Spinat",
+        150
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 109,
+    "name": "Älplermagronen mit Apfelmus",
+    "ingredients": "Magronen (trocken), Kartoffeln, Rahm, Bergkäse, Zwiebeln, Apfelmus",
+    "category": "Schweizer Küche",
+    "portion": 360,
+    "nutrition": [
+      23.1,
+      6.1,
+      8.0,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Magronen (trocken)",
+        70
+      ],
+      [
+        "Kartoffeln",
+        120
+      ],
+      [
+        "Rahm",
+        50
+      ],
+      [
+        "Bergkäse",
+        40
+      ],
+      [
+        "Zwiebeln",
+        40
+      ],
+      [
+        "Apfelmus",
+        80
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 110,
+    "name": "Hacktätschli mit Ofengemüse",
+    "ingredients": "Hackfleisch, Eier, Paniermehl, Zwiebeln, Rüebli, Kartoffeln, Zucchetti, Öl",
+    "category": "Schweizer Küche",
+    "portion": 500,
+    "nutrition": [
+      8.8,
+      7.1,
+      7.5,
+      1.6
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        130
+      ],
+      [
+        "Eier",
+        20
+      ],
+      [
+        "Paniermehl",
+        15
+      ],
+      [
+        "Zwiebeln",
+        25
+      ],
+      [
+        "Rüebli",
+        100
+      ],
+      [
+        "Kartoffeln",
+        150
+      ],
+      [
+        "Zucchetti",
+        100
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 111,
+    "name": "Pouletgeschnetzeltes an Rahmsauce",
+    "ingredients": "Poulet, Rahm, Champignons, Zwiebeln, Reis (trocken), Öl",
+    "category": "Schweizer Küche",
+    "portion": 370,
+    "nutrition": [
+      15.3,
+      11.4,
+      9.3,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Poulet",
+        150
+      ],
+      [
+        "Rahm",
+        60
+      ],
+      [
+        "Champignons",
+        100
+      ],
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Reis (trocken)",
+        65
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 112,
+    "name": "Käseschnitten mit Salat",
+    "ingredients": "Brot, Käse, Eier, Milch, Blattsalat, Öl",
+    "category": "Schweizer Küche",
+    "portion": 330,
+    "nutrition": [
+      15.9,
+      11.4,
+      11.7,
+      1.8
+    ],
+    "recipe": [
+      [
+        "Brot",
+        100
+      ],
+      [
+        "Käse",
+        70
+      ],
+      [
+        "Eier",
+        50
+      ],
+      [
+        "Milch",
+        40
+      ],
+      [
+        "Blattsalat",
+        100
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 113,
+    "name": "Lasagne",
+    "ingredients": "Lasagneblätter (trocken), Hackfleisch, Tomaten, Zwiebeln, Milch, Mehl, Butter, Parmesan",
+    "category": "Italienische Küche",
+    "portion": 450,
+    "nutrition": [
+      15.5,
+      9.2,
+      8.0,
+      1.1
+    ],
+    "recipe": [
+      [
+        "Lasagneblätter (trocken)",
+        70
+      ],
+      [
+        "Hackfleisch",
+        100
+      ],
+      [
+        "Tomaten",
+        150
+      ],
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Milch",
+        100
+      ],
+      [
+        "Mehl",
+        10
+      ],
+      [
+        "Butter",
+        10
+      ],
+      [
+        "Parmesan",
+        25
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 114,
+    "name": "Gnocchi mit Salbeibutter",
+    "ingredients": "Gnocchi, Butter, frischer Salbei, Parmesan",
+    "category": "Italienische Küche",
+    "portion": 270,
+    "nutrition": [
+      27.9,
+      6.8,
+      10.6,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Gnocchi",
+        250
+      ],
+      [
+        "Butter",
+        20
+      ],
+      [
+        "frischer Salbei",
+        3
+      ],
+      [
+        "Parmesan",
+        25
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 115,
+    "name": "Selbstgemachte Pizza",
+    "ingredients": "Mehl, Hefe, Tomaten, Mozzarella, Öl",
+    "category": "Italienische Küche",
+    "portion": 310,
+    "nutrition": [
+      30.7,
+      10.8,
+      10.3,
+      1.7
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        130
+      ],
+      [
+        "Hefe",
+        3
+      ],
+      [
+        "Tomaten",
+        100
+      ],
+      [
+        "Mozzarella",
+        100
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 116,
+    "name": "Risotto mit Pilzen",
+    "ingredients": "Risottoreis (trocken), Pilze, Zwiebeln, Bouillon, Parmesan, Butter",
+    "category": "Italienische Küche",
+    "portion": 500,
+    "nutrition": [
+      14.3,
+      3.8,
+      4.1,
+      0.6
+    ],
+    "recipe": [
+      [
+        "Risottoreis (trocken)",
+        85
+      ],
+      [
+        "Pilze",
+        150
+      ],
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Bouillon",
+        220
+      ],
+      [
+        "Parmesan",
+        25
+      ],
+      [
+        "Butter",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 117,
+    "name": "Auberginen-Parmigiana",
+    "ingredients": "Auberginen, Tomaten, Mozzarella, Parmesan, Basilikum, Öl",
+    "category": "Italienische Küche",
+    "portion": 490,
+    "nutrition": [
+      2.7,
+      6.2,
+      8.6,
+      2.0
+    ],
+    "recipe": [
+      [
+        "Auberginen",
+        250
+      ],
+      [
+        "Tomaten",
+        150
+      ],
+      [
+        "Mozzarella",
+        100
+      ],
+      [
+        "Parmesan",
+        25
+      ],
+      [
+        "Basilikum",
+        5
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 118,
+    "name": "Omelette mit Pilzen und Käse",
+    "ingredients": "Eier, Champignons, Käse, Öl",
+    "category": "Einfache Alltagsgerichte",
+    "portion": 300,
+    "nutrition": [
+      1.3,
+      12.2,
+      12.8,
+      0.4
+    ],
+    "recipe": [
+      [
+        "Eier",
+        150
+      ],
+      [
+        "Champignons",
+        120
+      ],
+      [
+        "Käse",
+        50
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 119,
+    "name": "Gefüllte Crêpes",
+    "ingredients": "Mehl, Eier, Milch, Schinken, Käse, Champignons, Öl",
+    "category": "Einfache Alltagsgerichte",
+    "portion": 420,
+    "nutrition": [
+      14.6,
+      11.7,
+      9.3,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        75
+      ],
+      [
+        "Eier",
+        70
+      ],
+      [
+        "Milch",
+        120
+      ],
+      [
+        "Schinken",
+        60
+      ],
+      [
+        "Käse",
+        50
+      ],
+      [
+        "Champignons",
+        80
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 120,
+    "name": "Gemüsewähe",
+    "ingredients": "Wähenteig, Gemüse, Eier, Rahm, Käse",
+    "category": "Einfache Alltagsgerichte",
+    "portion": 400,
+    "nutrition": [
+      12.8,
+      7.4,
+      14.1,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Wähenteig",
+        100
+      ],
+      [
+        "Gemüse",
+        180
+      ],
+      [
+        "Eier",
+        70
+      ],
+      [
+        "Rahm",
+        50
+      ],
+      [
+        "Käse",
+        40
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 121,
+    "name": "Überbackene Toasts",
+    "ingredients": "Toastbrot, Schinken, Käse, Tomaten",
+    "category": "Einfache Alltagsgerichte",
+    "portion": 320,
+    "nutrition": [
+      19.2,
+      13.1,
+      7.9,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Toastbrot",
+        120
+      ],
+      [
+        "Schinken",
+        70
+      ],
+      [
+        "Käse",
+        60
+      ],
+      [
+        "Tomaten",
+        100
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 122,
+    "name": "Gefüllte Peperoni",
+    "ingredients": "Peperoni, Hackfleisch, Reis (trocken), Tomaten, Zwiebeln, Käse",
+    "category": "Einfache Alltagsgerichte",
+    "portion": 460,
+    "nutrition": [
+      11.6,
+      8.4,
+      6.1,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Peperoni",
+        200
+      ],
+      [
+        "Hackfleisch",
+        120
+      ],
+      [
+        "Reis (trocken)",
+        50
+      ],
+      [
+        "Tomaten",
+        80
+      ],
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Käse",
+        30
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 123,
+    "name": "Kartoffelgratin",
+    "ingredients": "Kartoffeln, Rahm, Milch, Käse, Knoblauch",
+    "category": "Einfache Alltagsgerichte",
+    "portion": 430,
+    "nutrition": [
+      11.9,
+      5.3,
+      8.8,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Kartoffeln",
+        300
+      ],
+      [
+        "Rahm",
+        70
+      ],
+      [
+        "Milch",
+        50
+      ],
+      [
+        "Käse",
+        50
+      ],
+      [
+        "Knoblauch",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 124,
+    "name": "Paniertes Schnitzel mit Salat",
+    "ingredients": "Schweinsschnitzel, Eier, Mehl, Paniermehl, Zitrone, Blattsalat, Öl",
+    "category": "Gerichte mit Fleisch",
+    "portion": 360,
+    "nutrition": [
+      9.9,
+      12.5,
+      6.6,
+      1.3
+    ],
+    "recipe": [
+      [
+        "Schweinsschnitzel",
+        150
+      ],
+      [
+        "Eier",
+        30
+      ],
+      [
+        "Mehl",
+        15
+      ],
+      [
+        "Paniermehl",
+        30
+      ],
+      [
+        "Zitrone",
+        15
+      ],
+      [
+        "Blattsalat",
+        150
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 125,
+    "name": "Fleischbällchen an Tomatensauce",
+    "ingredients": "Hackfleisch, Eier, Paniermehl, Zwiebeln, Tomaten, Knoblauch, Öl",
+    "category": "Gerichte mit Fleisch",
+    "portion": 390,
+    "nutrition": [
+      6.1,
+      9.7,
+      8.7,
+      1.0
+    ],
+    "recipe": [
+      [
+        "Hackfleisch",
+        150
+      ],
+      [
+        "Eier",
+        25
+      ],
+      [
+        "Paniermehl",
+        20
+      ],
+      [
+        "Zwiebeln",
+        40
+      ],
+      [
+        "Tomaten",
+        180
+      ],
+      [
+        "Knoblauch",
+        5
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 126,
+    "name": "Selbstgemachter Döner",
+    "ingredients": "Poulet, Fladenbrot, Salat, Tomaten, Zwiebeln, Joghurt, Knoblauch, Öl",
+    "category": "Gerichte mit Fleisch",
+    "portion": 450,
+    "nutrition": [
+      14.9,
+      10.7,
+      4.7,
+      1.7
+    ],
+    "recipe": [
+      [
+        "Poulet",
+        150
+      ],
+      [
+        "Fladenbrot",
+        120
+      ],
+      [
+        "Salat",
+        60
+      ],
+      [
+        "Tomaten",
+        80
+      ],
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Joghurt",
+        50
+      ],
+      [
+        "Knoblauch",
+        4
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 127,
+    "name": "Ofenpoulet mit Gemüse",
+    "ingredients": "Pouletschenkel, Kartoffeln, Rüebli, Zwiebeln, Zucchetti, Öl",
+    "category": "Gerichte mit Fleisch",
+    "portion": 590,
+    "nutrition": [
+      7.6,
+      6.7,
+      6.3,
+      1.6
+    ],
+    "recipe": [
+      [
+        "Pouletschenkel",
+        180
+      ],
+      [
+        "Kartoffeln",
+        220
+      ],
+      [
+        "Rüebli",
+        100
+      ],
+      [
+        "Zwiebeln",
+        40
+      ],
+      [
+        "Zucchetti",
+        100
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 128,
+    "name": "Steak-Sandwich",
+    "ingredients": "Rindsteak, Brot, Zwiebeln, Rucola, Senf, Öl",
+    "category": "Gerichte mit Fleisch",
+    "portion": 320,
+    "nutrition": [
+      19.2,
+      14.2,
+      6.1,
+      2.0
+    ],
+    "recipe": [
+      [
+        "Rindsteak",
+        150
+      ],
+      [
+        "Brot",
+        120
+      ],
+      [
+        "Zwiebeln",
+        40
+      ],
+      [
+        "Rucola",
+        30
+      ],
+      [
+        "Senf",
+        10
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 129,
+    "name": "Kürbiscremesuppe mit Brot",
+    "ingredients": "Kürbis, Kartoffeln, Zwiebeln, Rahm, Bouillon, Brot",
+    "category": "Leichtere Gerichte",
+    "portion": 630,
+    "nutrition": [
+      11.5,
+      2.0,
+      2.4,
+      1.5
+    ],
+    "recipe": [
+      [
+        "Kürbis",
+        250
+      ],
+      [
+        "Kartoffeln",
+        100
+      ],
+      [
+        "Zwiebeln",
+        40
+      ],
+      [
+        "Rahm",
+        40
+      ],
+      [
+        "Bouillon",
+        150
+      ],
+      [
+        "Brot",
+        80
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 130,
+    "name": "Tomaten-Mozzarella-Salat",
+    "ingredients": "Tomaten, Mozzarella, frischer Basilikum, Öl",
+    "category": "Leichtere Gerichte",
+    "portion": 320,
+    "nutrition": [
+      2.5,
+      7.8,
+      10.7,
+      0.9
+    ],
+    "recipe": [
+      [
+        "Tomaten",
+        220
+      ],
+      [
+        "Mozzarella",
+        125
+      ],
+      [
+        "frischer Basilikum",
+        5
+      ],
+      [
+        "Öl",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 131,
+    "name": "Caesar Salad",
+    "ingredients": "Lattich, Parmesan, Brot, Poulet, Eier, Zitrone, Sardellen, Öl",
+    "category": "Leichtere Gerichte",
+    "portion": 410,
+    "nutrition": [
+      8.1,
+      13.2,
+      9.0,
+      1.4
+    ],
+    "recipe": [
+      [
+        "Lattich",
+        150
+      ],
+      [
+        "Parmesan",
+        25
+      ],
+      [
+        "Brot",
+        60
+      ],
+      [
+        "Poulet",
+        130
+      ],
+      [
+        "Eier",
+        50
+      ],
+      [
+        "Zitrone",
+        15
+      ],
+      [
+        "Sardellen",
+        10
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 132,
+    "name": "Bruschetta",
+    "ingredients": "Brot, Tomaten, Knoblauch, frischer Basilikum, Öl",
+    "category": "Leichtere Gerichte",
+    "portion": 290,
+    "nutrition": [
+      22.3,
+      4.5,
+      5.5,
+      2.5
+    ],
+    "recipe": [
+      [
+        "Brot",
+        120
+      ],
+      [
+        "Tomaten",
+        180
+      ],
+      [
+        "Knoblauch",
+        5
+      ],
+      [
+        "frischer Basilikum",
+        5
+      ],
+      [
+        "Öl",
+        12
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 133,
+    "name": "Linseneintopf",
+    "ingredients": "Linsen (trocken), Rüebli, Lauch, Kartoffeln, Zwiebeln, Bouillon, Öl",
+    "category": "Leichtere Gerichte",
+    "portion": 580,
+    "nutrition": [
+      11.7,
+      3.9,
+      1.7,
+      2.7
+    ],
+    "recipe": [
+      [
+        "Linsen (trocken)",
+        75
+      ],
+      [
+        "Rüebli",
+        100
+      ],
+      [
+        "Lauch",
+        70
+      ],
+      [
+        "Kartoffeln",
+        120
+      ],
+      [
+        "Zwiebeln",
+        40
+      ],
+      [
+        "Bouillon",
+        200
+      ],
+      [
+        "Öl",
+        8
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 134,
+    "name": "Warme Focaccia mit Gemüse",
+    "ingredients": "Mehl, Hefe, Zucchetti, Peperoni, Tomaten, Rosmarin, Öl",
+    "category": "Leichtere Gerichte",
+    "portion": 340,
+    "nutrition": [
+      27.2,
+      4.7,
+      5.3,
+      2.1
+    ],
+    "recipe": [
+      [
+        "Mehl",
+        120
+      ],
+      [
+        "Hefe",
+        3
+      ],
+      [
+        "Zucchetti",
+        80
+      ],
+      [
+        "Peperoni",
+        80
+      ],
+      [
+        "Tomaten",
+        80
+      ],
+      [
+        "Rosmarin",
+        3
+      ],
+      [
+        "Öl",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 135,
+    "name": "Pouletbrust",
+    "category": "Fleisch",
+    "ingredients": "Pouletbrust, Öl",
+    "portion": 120,
+    "nutrition": [
+      0.0,
+      29.7,
+      6.8,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Pouletbrust",
+        155
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 136,
+    "name": "Broccoli",
+    "category": "Gemüse und Hülsenfrüchte",
+    "ingredients": "Broccoli",
+    "portion": 150,
+    "nutrition": [
+      3.3,
+      3.3,
+      0.4,
+      3.3
+    ],
+    "recipe": [
+      [
+        "Broccoli",
+        165
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 137,
+    "name": "Spinat",
+    "category": "Gemüse und Hülsenfrüchte",
+    "ingredients": "Spinat, Öl",
+    "portion": 150,
+    "nutrition": [
+      2.7,
+      2.7,
+      3.7,
+      2.7
+    ],
+    "recipe": [
+      [
+        "Spinat",
+        200
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 138,
+    "name": "Vollkornteigwaren",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "ingredients": "Vollkornteigwaren (trocken)",
+    "portion": 200,
+    "nutrition": [
+      27.6,
+      5.5,
+      1.3,
+      3.8
+    ],
+    "recipe": [
+      [
+        "Vollkornteigwaren (trocken)",
+        85
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 139,
+    "name": "Reis",
+    "ingredients": "Reis (trocken)",
+    "category": "Reis",
+    "step": 0,
+    "filter": "Reis",
+    "portion": 180,
+    "nutrition": [
+      28.2,
+      2.5,
+      0.3,
+      0.5
+    ],
+    "recipe": [
+      [
+        "Reis (trocken)",
+        65
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 140,
+    "name": "Lachs",
+    "ingredients": "Lachs, Öl",
+    "category": "Fisch",
+    "step": 1,
+    "filter": "Fisch",
+    "portion": 130,
+    "nutrition": [
+      0.0,
+      23.1,
+      17.3,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Lachs",
+        150
+      ],
+      [
+        "Öl",
+        3
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 141,
+    "name": "Spiegelei",
+    "ingredients": "Eier, Öl",
+    "category": "Eier & Käse",
+    "step": 1,
+    "filter": "Eier & Käse",
+    "portion": 100,
+    "nutrition": [
+      1.1,
+      13.7,
+      15.5,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Eier",
+        105
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 142,
+    "name": "Naturquark",
+    "ingredients": "Quark",
+    "category": "Eier & Käse",
+    "step": 1,
+    "filter": "Eier & Käse",
+    "portion": 150,
+    "nutrition": [
+      4.0,
+      12.0,
+      2.0,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Quark",
+        150
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 143,
+    "name": "Kichererbsen",
+    "ingredients": "Kichererbsen (trocken)",
+    "category": "Hülsenfrüchte",
+    "step": 1,
+    "filter": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      18.0,
+      9.2,
+      1.6,
+      6.0
+    ],
+    "recipe": [
+      [
+        "Kichererbsen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 144,
+    "name": "Grüner Salat",
+    "ingredients": "Blattsalat, Öl, Essig",
+    "category": "Salat",
+    "step": 3,
+    "filter": "Salat",
+    "portion": 100,
+    "nutrition": [
+      1.9,
+      1.9,
+      5.3,
+      1.9
+    ],
+    "recipe": [
+      [
+        "Blattsalat",
+        95
+      ],
+      [
+        "Öl",
+        5
+      ],
+      [
+        "Essig",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 145,
+    "name": "Rüebli",
+    "ingredients": "Rüebli",
+    "category": "Gemüse",
+    "step": 3,
+    "filter": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      7.7,
+      1.1,
+      0.2,
+      3.3
+    ],
+    "recipe": [
+      [
+        "Rüebli",
+        165
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 146,
+    "name": "Nüsse",
+    "ingredients": "Nüsse",
+    "category": "Nüsse & Samen",
+    "step": 3,
+    "filter": "Nüsse & Samen",
+    "portion": 25,
+    "nutrition": [
+      9.0,
+      20.0,
+      55.0,
+      8.0
+    ],
+    "recipe": [
+      [
+        "Nüsse",
+        25
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 147,
+    "name": "Zucchetti",
+    "ingredients": "Zucchetti",
+    "category": "Gemüse",
+    "step": 3,
+    "filter": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      2.3,
+      1.4,
+      0.3,
+      1.2
+    ],
+    "recipe": [
+      [
+        "Zucchetti",
+        170
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 148,
+    "name": "Linsen",
+    "ingredients": "Linsen (trocken)",
+    "category": "Hülsenfrüchte",
+    "step": 1,
+    "filter": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      19.6,
+      9.6,
+      0.6,
+      4.4
+    ],
+    "recipe": [
+      [
+        "Linsen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+  },
+  {
+    "id": 149,
+    "name": "Quinoa",
+    "ingredients": "Quinoa (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      18.52,
+      4.55,
+      1.95,
+      2.27
+    ],
+    "recipe": [
+      [
+        "Quinoa (trocken)",
+        65
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 150,
+    "name": "Bulgur",
+    "ingredients": "Bulgur (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      15.75,
+      3.0,
+      0.33,
+      3.0
+    ],
+    "recipe": [
+      [
+        "Bulgur (trocken)",
+        50
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 151,
+    "name": "Hirse",
+    "ingredients": "Hirse (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      20.8,
+      3.58,
+      1.36,
+      2.76
+    ],
+    "recipe": [
+      [
+        "Hirse (trocken)",
+        65
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 152,
+    "name": "Buchweizen",
+    "ingredients": "Buchweizen (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      16.91,
+      3.66,
+      0.94,
+      2.75
+    ],
+    "recipe": [
+      [
+        "Buchweizen (trocken)",
+        55
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 153,
+    "name": "Amaranth",
+    "ingredients": "Amaranth (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      16.11,
+      3.74,
+      1.93,
+      1.84
+    ],
+    "recipe": [
+      [
+        "Amaranth (trocken)",
+        55
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 154,
+    "name": "Teff",
+    "ingredients": "Teff (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      17.88,
+      3.66,
+      0.66,
+      2.2
+    ],
+    "recipe": [
+      [
+        "Teff (trocken)",
+        55
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 155,
+    "name": "Dinkelkörner",
+    "ingredients": "Dinkel (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      22.31,
+      5.47,
+      0.9,
+      4.01
+    ],
+    "recipe": [
+      [
+        "Dinkel (trocken)",
+        75
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 156,
+    "name": "Rollgerste gekocht",
+    "ingredients": "Rollgerste (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      21.7,
+      3.5,
+      0.42,
+      5.46
+    ],
+    "recipe": [
+      [
+        "Rollgerste (trocken)",
+        70
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 157,
+    "name": "Couscous",
+    "ingredients": "Couscous (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      23.4,
+      3.9,
+      0.49,
+      1.62
+    ],
+    "recipe": [
+      [
+        "Couscous (trocken)",
+        65
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 158,
+    "name": "Wildreis",
+    "ingredients": "Wildreis (trocken)",
+    "category": "Reis",
+    "portion": 200,
+    "nutrition": [
+      20.4,
+      4.41,
+      0.33,
+      1.86
+    ],
+    "recipe": [
+      [
+        "Wildreis (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Reis"
+  },
+  {
+    "id": 159,
+    "name": "Vollkornreis",
+    "ingredients": "Vollkornreis (trocken)",
+    "category": "Reis",
+    "portion": 200,
+    "nutrition": [
+      25.55,
+      2.62,
+      1.12,
+      1.23
+    ],
+    "recipe": [
+      [
+        "Vollkornreis (trocken)",
+        70
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Reis"
+  },
+  {
+    "id": 160,
+    "name": "Sorghum",
+    "ingredients": "Sorghum (trocken)",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 200,
+    "nutrition": [
+      21.12,
+      3.44,
+      1.14,
+      2.18
+    ],
+    "recipe": [
+      [
+        "Sorghum (trocken)",
+        65
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  },
+  {
+    "id": 161,
+    "name": "Haferbrei mit Wasser",
+    "ingredients": "Haferflocken",
+    "category": "Hafer & Griess",
+    "portion": 250,
+    "nutrition": [
+      10.62,
+      2.34,
+      1.26,
+      1.8
+    ],
+    "recipe": [
+      [
+        "Haferflocken",
+        45
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Hafer & Griess"
+  },
+  {
+    "id": 162,
+    "name": "Hartweizengriess gekocht",
+    "ingredients": "Hartweizengriess (trocken)",
+    "category": "Hafer & Griess",
+    "portion": 250,
+    "nutrition": [
+      15.18,
+      2.79,
+      0.24,
+      0.86
+    ],
+    "recipe": [
+      [
+        "Hartweizengriess (trocken)",
+        55
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Hafer & Griess"
+  },
+  {
+    "id": 163,
+    "name": "Reisnudeln",
+    "ingredients": "Reisnudeln (trocken)",
+    "category": "Teigwaren & Knödel",
+    "portion": 200,
+    "nutrition": [
+      25.35,
+      1.95,
+      0.2,
+      0.52
+    ],
+    "recipe": [
+      [
+        "Reisnudeln (trocken)",
+        65
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Teigwaren & Knödel"
+  },
+  {
+    "id": 164,
+    "name": "Soba-Nudeln",
+    "ingredients": "Soba (trocken)",
+    "category": "Teigwaren & Knödel",
+    "portion": 200,
+    "nutrition": [
+      26.25,
+      5.25,
+      0.75,
+      1.5
+    ],
+    "recipe": [
+      [
+        "Soba (trocken)",
+        75
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Teigwaren & Knödel"
+  },
+  {
+    "id": 165,
+    "name": "Glasnudeln",
+    "ingredients": "Glasnudeln (trocken)",
+    "category": "Teigwaren & Knödel",
+    "portion": 200,
+    "nutrition": [
+      23.38,
+      0.06,
+      0.03,
+      0.14
+    ],
+    "recipe": [
+      [
+        "Glasnudeln (trocken)",
+        55
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Teigwaren & Knödel"
+  },
+  {
+    "id": 166,
+    "name": "Süsskartoffeln gedämpft",
+    "ingredients": "Süsskartoffeln",
+    "category": "Kartoffeln & Wurzeln",
+    "portion": 200,
+    "nutrition": [
+      18.7,
+      1.76,
+      0.11,
+      3.3
+    ],
+    "recipe": [
+      [
+        "Süsskartoffeln",
+        220
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Kartoffeln & Wurzeln"
+  },
+  {
+    "id": 167,
+    "name": "Maniok gekocht",
+    "ingredients": "Maniok (geschält)",
+    "category": "Kartoffeln & Wurzeln",
+    "portion": 200,
+    "nutrition": [
+      37.8,
+      1.47,
+      0.32,
+      1.89
+    ],
+    "recipe": [
+      [
+        "Maniok (geschält)",
+        210
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Kartoffeln & Wurzeln"
+  },
+  {
+    "id": 168,
+    "name": "Kochbanane gekocht",
+    "ingredients": "Kochbanane (geschält)",
+    "category": "Kartoffeln & Wurzeln",
+    "portion": 200,
+    "nutrition": [
+      30.45,
+      1.36,
+      0.42,
+      2.41
+    ],
+    "recipe": [
+      [
+        "Kochbanane (geschält)",
+        210
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Kartoffeln & Wurzeln"
+  },
+  {
+    "id": 169,
+    "name": "Tofu gebraten",
+    "ingredients": "Tofu natur, Öl",
+    "category": "Pflanzlich",
+    "portion": 140,
+    "nutrition": [
+      1.07,
+      15.0,
+      12.14,
+      1.07
+    ],
+    "recipe": [
+      [
+        "Tofu natur",
+        150
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Pflanzlich"
+  },
+  {
+    "id": 170,
+    "name": "Tempeh gebraten",
+    "ingredients": "Tempeh, Öl",
+    "category": "Pflanzlich",
+    "portion": 140,
+    "nutrition": [
+      4.29,
+      20.36,
+      15.36,
+      4.29
+    ],
+    "recipe": [
+      [
+        "Tempeh",
+        150
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Pflanzlich"
+  },
+  {
+    "id": 171,
+    "name": "Seitan gebraten",
+    "ingredients": "Seitan, Öl",
+    "category": "Pflanzlich",
+    "portion": 140,
+    "nutrition": [
+      6.43,
+      25.71,
+      5.71,
+      1.07
+    ],
+    "recipe": [
+      [
+        "Seitan",
+        150
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Pflanzlich"
+  },
+  {
+    "id": 172,
+    "name": "Edamame",
+    "ingredients": "Edamame (geschält)",
+    "category": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      4.0,
+      12.0,
+      5.0,
+      5.0
+    ],
+    "recipe": [
+      [
+        "Edamame (geschält)",
+        150
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 173,
+    "name": "Schwarze Bohnen",
+    "ingredients": "Schwarze Bohnen (trocken)",
+    "category": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      18.8,
+      8.8,
+      0.56,
+      6.4
+    ],
+    "recipe": [
+      [
+        "Schwarze Bohnen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 174,
+    "name": "Kidneybohnen",
+    "ingredients": "Kidneybohnen (trocken)",
+    "category": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      18.4,
+      9.2,
+      0.4,
+      6.0
+    ],
+    "recipe": [
+      [
+        "Kidneybohnen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 175,
+    "name": "Weisse Bohnen",
+    "ingredients": "Weisse Bohnen (trocken)",
+    "category": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      18.4,
+      9.2,
+      0.4,
+      6.0
+    ],
+    "recipe": [
+      [
+        "Weisse Bohnen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 176,
+    "name": "Mungbohnen",
+    "ingredients": "Mungbohnen (trocken)",
+    "category": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      18.4,
+      9.6,
+      0.48,
+      6.4
+    ],
+    "recipe": [
+      [
+        "Mungbohnen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 177,
+    "name": "Rote Linsen",
+    "ingredients": "Rote Linsen (trocken)",
+    "category": "Hülsenfrüchte",
+    "portion": 150,
+    "nutrition": [
+      20.8,
+      10.0,
+      0.6,
+      4.0
+    ],
+    "recipe": [
+      [
+        "Rote Linsen (trocken)",
+        60
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 178,
+    "name": "Kabeljau gedämpft",
+    "ingredients": "Kabeljau",
+    "category": "Fisch",
+    "portion": 140,
+    "nutrition": [
+      0.0,
+      20.57,
+      0.8,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Kabeljau",
+        160
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Fisch"
+  },
+  {
+    "id": 179,
+    "name": "Forelle gebraten",
+    "ingredients": "Forellenfilet, Öl",
+    "category": "Fisch",
+    "portion": 140,
+    "nutrition": [
+      0.0,
+      22.86,
+      10.43,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Forellenfilet",
+        160
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Fisch"
+  },
+  {
+    "id": 180,
+    "name": "Garnelen gebraten",
+    "ingredients": "Garnelen (geschält), Öl",
+    "category": "Fisch",
+    "portion": 140,
+    "nutrition": [
+      0.0,
+      22.86,
+      4.71,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Garnelen (geschält)",
+        160
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Fisch"
+  },
+  {
+    "id": 181,
+    "name": "Skyr natur",
+    "ingredients": "Skyr",
+    "category": "Eier & Käse",
+    "portion": 150,
+    "nutrition": [
+      4.0,
+      11.0,
+      0.2,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Skyr",
+        150
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Eier & Käse"
+  },
+  {
+    "id": 182,
+    "name": "Hüttenkäse",
+    "ingredients": "Hüttenkäse",
+    "category": "Eier & Käse",
+    "portion": 150,
+    "nutrition": [
+      3.0,
+      12.0,
+      4.0,
+      0.0
+    ],
+    "recipe": [
+      [
+        "Hüttenkäse",
+        150
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Eier & Käse"
+  },
+  {
+    "id": 183,
+    "name": "Erbsen",
+    "ingredients": "Erbsen",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      9.0,
+      5.0,
+      0.4,
+      5.0
+    ],
+    "recipe": [
+      [
+        "Erbsen",
+        150
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 184,
+    "name": "Rosenkohl",
+    "ingredients": "Rosenkohl",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      5.33,
+      3.63,
+      0.32,
+      4.05
+    ],
+    "recipe": [
+      [
+        "Rosenkohl",
+        160
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 185,
+    "name": "Fenchel",
+    "ingredients": "Fenchel",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      4.27,
+      1.28,
+      0.21,
+      3.2
+    ],
+    "recipe": [
+      [
+        "Fenchel",
+        160
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 186,
+    "name": "Pak Choi",
+    "ingredients": "Pak Choi",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      1.2,
+      1.8,
+      0.24,
+      1.2
+    ],
+    "recipe": [
+      [
+        "Pak Choi",
+        180
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 187,
+    "name": "Grünkohl",
+    "ingredients": "Grünkohl",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      4.8,
+      3.6,
+      1.08,
+      4.8
+    ],
+    "recipe": [
+      [
+        "Grünkohl",
+        180
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 188,
+    "name": "Randen",
+    "ingredients": "Randen",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      7.47,
+      1.71,
+      0.21,
+      2.99
+    ],
+    "recipe": [
+      [
+        "Randen",
+        160
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 189,
+    "name": "Okra",
+    "ingredients": "Okra",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      4.27,
+      2.13,
+      0.21,
+      3.41
+    ],
+    "recipe": [
+      [
+        "Okra",
+        160
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 190,
+    "name": "Artischockenherzen",
+    "ingredients": "Artischockenherzen",
+    "category": "Gemüse",
+    "portion": 150,
+    "nutrition": [
+      5.0,
+      3.0,
+      0.3,
+      5.0
+    ],
+    "recipe": [
+      [
+        "Artischockenherzen",
+        150
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Gemüse"
+  },
+  {
+    "id": 191,
+    "name": "Avocado",
+    "ingredients": "Avocado (Fruchtfleisch)",
+    "category": "Ergänzungen",
+    "portion": 80,
+    "nutrition": [
+      2.0,
+      2.0,
+      15.0,
+      6.7
+    ],
+    "recipe": [
+      [
+        "Avocado (Fruchtfleisch)",
+        80
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Ergänzungen"
+  },
+  {
+    "id": 192,
+    "name": "Kürbiskerne",
+    "ingredients": "Kürbiskerne",
+    "category": "Kerne & Samen",
+    "portion": 20,
+    "nutrition": [
+      5.0,
+      30.0,
+      49.0,
+      6.0
+    ],
+    "recipe": [
+      [
+        "Kürbiskerne",
+        20
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Kerne & Samen"
+  },
+  {
+    "id": 193,
+    "name": "Leinsamen geschrotet",
+    "ingredients": "Leinsamen",
+    "category": "Kerne & Samen",
+    "portion": 10,
+    "nutrition": [
+      2.0,
+      18.0,
+      42.0,
+      27.0
+    ],
+    "recipe": [
+      [
+        "Leinsamen",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Kerne & Samen"
+  },
+  {
+    "id": 194,
+    "name": "Chiasamen",
+    "ingredients": "Chiasamen",
+    "category": "Kerne & Samen",
+    "portion": 10,
+    "nutrition": [
+      8.0,
+      17.0,
+      31.0,
+      34.0
+    ],
+    "recipe": [
+      [
+        "Chiasamen",
+        10
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Kerne & Samen"
+  },
+  {
+    "id": 195,
+    "name": "Sesam",
+    "ingredients": "Sesam",
+    "category": "Kerne & Samen",
+    "portion": 15,
+    "nutrition": [
+      12.0,
+      18.0,
+      50.0,
+      12.0
+    ],
+    "recipe": [
+      [
+        "Sesam",
+        15
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 3,
+    "filter": "Kerne & Samen"
+  },
+  {
+    "id": 196,
+    "name": "Milchgriess",
+    "ingredients": "Hartweizengriess (trocken), Milch",
+    "category": "Hafer & Griess",
+    "portion": 250,
+    "nutrition": [
+      16.62,
+      5.14,
+      3.14,
+      0.7
+    ],
+    "recipe": [
+      [
+        "Hartweizengriess (trocken)",
+        45
+      ],
+      [
+        "Milch",
+        210
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Hafer & Griess"
+  },
+  {
+    "id": 197,
+    "name": "Porridge mit Milch",
+    "ingredients": "Haferflocken, Milch",
+    "category": "Hafer & Griess",
+    "portion": 250,
+    "nutrition": [
+      16.0,
+      5.46,
+      4.34,
+      2.0
+    ],
+    "recipe": [
+      [
+        "Haferflocken",
+        50
+      ],
+      [
+        "Milch",
+        210
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Hafer & Griess"
+  },
+  {
+    "id": 198,
+    "name": "Herzhafte Haferflocken-Tätschli",
+    "ingredients": "Haferflocken, Ei, Rüebli, Öl",
+    "category": "Hafer & Griess",
+    "portion": 150,
+    "nutrition": [
+      26.27,
+      9.87,
+      9.53,
+      5.0
+    ],
+    "recipe": [
+      [
+        "Haferflocken",
+        60
+      ],
+      [
+        "Ei",
+        50
+      ],
+      [
+        "Rüebli",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Hafer & Griess"
+  },
+  {
+    "id": 199,
+    "name": "Tahinisauce",
+    "ingredients": "Tahini, Zitrone, Wasser",
+    "category": "Kalte Saucen",
+    "portion": 50,
+    "nutrition": [
+      5.0,
+      7.0,
+      21.6,
+      4.0
+    ],
+    "recipe": [
+      [
+        "Tahini",
+        20
+      ],
+      [
+        "Zitrone",
+        10
+      ],
+      [
+        "Wasser",
+        20
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 2,
+    "filter": "Kalte Saucen"
+  },
+  {
+    "id": 200,
+    "name": "Avocadocreme",
+    "ingredients": "Avocado (Fruchtfleisch), Zitrone",
+    "category": "Kalte Saucen",
+    "portion": 55,
+    "nutrition": [
+      2.27,
+      1.91,
+      13.64,
+      6.27
+    ],
+    "recipe": [
+      [
+        "Avocado (Fruchtfleisch)",
+        50
+      ],
+      [
+        "Zitrone",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 2,
+    "filter": "Kalte Saucen"
+  },
+  {
+    "id": 201,
+    "name": "Kokos-Currysauce",
+    "ingredients": "Kokosmilch, Currypaste",
+    "category": "Warme Saucen",
+    "portion": 70,
+    "nutrition": [
+      3.36,
+      2.36,
+      18.21,
+      0.07
+    ],
+    "recipe": [
+      [
+        "Kokosmilch",
+        70
+      ],
+      [
+        "Currypaste",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 2,
+    "filter": "Warme Saucen"
+  },
+  {
+    "id": 202,
+    "name": "Linsen-Dal",
+    "ingredients": "Rote Linsen (trocken), Zwiebeln, Tomaten, Öl",
+    "category": "Hülsenfrüchte",
+    "portion": 220,
+    "nutrition": [
+      17.0,
+      7.75,
+      2.76,
+      3.52
+    ],
+    "recipe": [
+      [
+        "Rote Linsen (trocken)",
+        65
+      ],
+      [
+        "Zwiebeln",
+        30
+      ],
+      [
+        "Tomaten",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 1,
+    "filter": "Hülsenfrüchte"
+  },
+  {
+    "id": 203,
+    "name": "Quinoa-Tätschli",
+    "ingredients": "Quinoa (trocken), Ei, Öl",
+    "category": "Getreide & Pseudogetreide",
+    "portion": 150,
+    "nutrition": [
+      19.33,
+      9.0,
+      8.67,
+      2.33
+    ],
+    "recipe": [
+      [
+        "Quinoa (trocken)",
+        50
+      ],
+      [
+        "Ei",
+        50
+      ],
+      [
+        "Öl",
+        5
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
+    "step": 0,
+    "filter": "Getreide & Pseudogetreide"
+  }
+]
