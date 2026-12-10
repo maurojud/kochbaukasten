@@ -1,0 +1,11 @@
+# Kochbaukasten 0.5
+Statische PWA ohne Backend. Persönliche Daten ausschliesslich in localStorage des jeweiligen Browserprofils und der jeweiligen Website-Adresse. Keine Synchronisierung. Backup unter Einstellungen exportieren/importieren; Browserdaten können gelöscht werden. Alte private/profile.json aus Version 0.4 kann importiert werden, niemals hochladen.
+
+## GitHub Pages
+Neues öffentliches Repository erstellen, ZIP entpacken und dessen Inhalt (index.html direkt im Repository-Wurzelordner) hochladen. Settings > Pages > Deploy from a branch > main > / (root) > Save. HTTPS-Adresse öffnen. Android Chrome: App installieren; iOS Safari: Teilen > Zum Home-Bildschirm. Nach erstmaligem vollständigem Laden Offline-Nutzung testen. Updates werden beim nächsten Laden erkannt; alte App-Fenster schliessen und erneut öffnen. Lokal Starten.bat mit Python 3 verwenden.
+
+## Daten
+203 Einträge, davon 55 neu. Standardrezepte mit angenommenen Gar-Ausbeuten und gerundeten Zutatenwerten. Kohlenhydrate ohne Ballaststoffe; Energie 4/4/9/2. Mengen sind Richtwerte, Wasser zum Kochen bei einfachen Getreiden nicht als Einkauf erfasst. Quellen zur Orientierung: https://fdc.nal.usda.gov/ ; https://www.naehrwertdaten.ch/ ; https://spicesimmersite.com/reference/foods/cereal-grains-and-pasta ; https://www.glnc.org.au/wp-content/uploads/2023/11/Ready-Reckoner-Grains.pdf . Nicht jeder Wert einzeln abgeglichen. Maniok nur geschält und vollständig nach Packungsanweisung zubereiten; getrocknete Bohnen nach Packungsanweisung einweichen und vollständig kochen.
+
+## Version 0.6
+Fixierte Navigation auf Desktop und kompakte mobile Nährwertleiste (Prozent der jeweiligen Ziele). Beim Wechsel zum Einkauf werden die Mengen proportional auf das Kalorienziel skaliert; erneute Anpassung ist optional. Rundung auf 0,1 g. Persönliche Daten bleiben im bisherigen localStorage-Schlüssel.
