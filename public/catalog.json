@@ -43,6 +43,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 125,
+      "max": 440
     }
   },
   {
@@ -89,6 +93,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -135,6 +143,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -177,6 +189,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -223,6 +239,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -272,6 +292,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -318,6 +342,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -369,6 +397,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -414,6 +446,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -467,6 +503,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -516,6 +556,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -569,6 +613,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -624,6 +672,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -670,6 +722,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -719,6 +775,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -772,6 +832,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -847,6 +911,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -896,6 +964,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -941,6 +1013,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -986,6 +1062,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1037,6 +1117,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Ricotta"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1088,6 +1172,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Ricotta"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1133,6 +1221,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1186,6 +1278,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Ricotta"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1237,6 +1333,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Altes Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1288,6 +1388,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Altes Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1336,6 +1440,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1387,6 +1495,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1436,6 +1548,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -1486,6 +1602,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1532,6 +1652,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1582,6 +1706,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1632,6 +1760,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1685,6 +1817,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1731,6 +1867,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1777,6 +1917,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1834,6 +1978,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1880,6 +2028,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1930,6 +2082,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -1987,6 +2143,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -2037,6 +2197,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -2082,6 +2246,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -2127,6 +2295,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 40,
+      "max": 150
     }
   },
   {
@@ -2176,6 +2348,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -2222,6 +2398,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -2271,6 +2451,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 50,
+      "max": 175
     }
   },
   {
@@ -2322,6 +2506,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 40,
+      "max": 150
     }
   },
   {
@@ -2375,6 +2563,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -2428,6 +2620,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -2474,6 +2670,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -2527,6 +2727,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -2572,6 +2776,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 210
     }
   },
   {
@@ -2623,6 +2831,10 @@
       "notes": [
         "Saisonales Gemüse passend zur Jahreszeit wählen"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -2668,6 +2880,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 80,
+      "max": 300
     }
   },
   {
@@ -2721,6 +2937,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 80,
+      "max": 300
     }
   },
   {
@@ -2780,6 +3000,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 80,
+      "max": 300
     }
   },
   {
@@ -2839,6 +3063,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 80,
+      "max": 300
     }
   },
   {
@@ -2892,6 +3120,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -2941,6 +3173,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3000,6 +3236,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella, Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3055,6 +3295,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3111,6 +3355,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3162,6 +3410,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3211,6 +3463,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3260,6 +3516,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3309,6 +3569,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -3357,6 +3621,10 @@
       "notes": [
         "Saisonales Gemüse passend zur Jahreszeit wählen"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3409,6 +3677,10 @@
         "Saisonales Gemüse passend zur Jahreszeit wählen",
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3464,6 +3736,10 @@
       "notes": [
         "Saisonales Gemüse passend zur Jahreszeit wählen"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3511,6 +3787,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3561,6 +3841,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3616,6 +3900,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3664,6 +3952,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3708,6 +4000,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3753,6 +4049,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3803,6 +4103,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 210
     }
   },
   {
@@ -3856,6 +4160,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3910,6 +4218,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -3958,6 +4270,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4011,6 +4327,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4068,6 +4388,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 210
     }
   },
   {
@@ -4121,6 +4445,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4160,6 +4488,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4217,6 +4549,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4274,6 +4610,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4339,6 +4679,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse, Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4382,6 +4726,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4421,6 +4769,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4474,6 +4826,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4521,6 +4877,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -4569,6 +4929,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 30,
+      "max": 145
     }
   },
   {
@@ -4616,6 +4980,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 20,
+      "max": 90
     }
   },
   {
@@ -4669,6 +5037,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 30,
+      "max": 145
     }
   },
   {
@@ -4718,6 +5090,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -4773,6 +5149,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -4828,6 +5208,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -4873,6 +5257,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -4924,6 +5312,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Weisswein"
       ]
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -4969,6 +5361,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 10,
+      "max": 30
     }
   },
   {
@@ -5018,6 +5414,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 10,
+      "max": 30
     }
   },
   {
@@ -5066,6 +5466,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 10,
+      "max": 40
     }
   },
   {
@@ -5106,6 +5510,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 10,
+      "max": 30
     }
   },
   {
@@ -5155,6 +5563,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -5199,6 +5611,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -5247,6 +5663,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Currypaste"
       ]
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -5297,6 +5717,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 25,
+      "max": 110
     }
   },
   {
@@ -5355,6 +5779,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 20,
+      "max": 90
     }
   },
   {
@@ -5405,6 +5833,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 270,
+      "max": 675
     }
   },
   {
@@ -5468,6 +5900,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bergkäse, Magronen (trocken)"
       ]
+    },
+    "portionBounds": {
+      "min": 215,
+      "max": 540
     }
   },
   {
@@ -5531,6 +5967,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 300,
+      "max": 750
     }
   },
   {
@@ -5590,6 +6030,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 220,
+      "max": 555
     }
   },
   {
@@ -5649,6 +6093,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot, Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 200,
+      "max": 495
     }
   },
   {
@@ -5712,6 +6160,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Lasagneblätter (trocken)"
       ]
+    },
+    "portionBounds": {
+      "min": 270,
+      "max": 675
     }
   },
   {
@@ -5759,6 +6211,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Gnocchi"
       ]
+    },
+    "portionBounds": {
+      "min": 160,
+      "max": 405
     }
   },
   {
@@ -5812,6 +6268,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella"
       ]
+    },
+    "portionBounds": {
+      "min": 185,
+      "max": 465
     }
   },
   {
@@ -5873,6 +6333,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 300,
+      "max": 750
     }
   },
   {
@@ -5926,6 +6390,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella"
       ]
+    },
+    "portionBounds": {
+      "min": 295,
+      "max": 735
     }
   },
   {
@@ -5981,6 +6449,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 180,
+      "max": 450
     }
   },
   {
@@ -6046,6 +6518,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 250,
+      "max": 630
     }
   },
   {
@@ -6106,6 +6582,10 @@
         "Saisonales Gemüse passend zur Jahreszeit wählen",
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse, Wähenteig"
       ]
+    },
+    "portionBounds": {
+      "min": 240,
+      "max": 600
     }
   },
   {
@@ -6153,6 +6633,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse, Toastbrot"
       ]
+    },
+    "portionBounds": {
+      "min": 190,
+      "max": 480
     }
   },
   {
@@ -6207,6 +6691,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 275,
+      "max": 690
     }
   },
   {
@@ -6266,6 +6754,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
       ]
+    },
+    "portionBounds": {
+      "min": 260,
+      "max": 645
     }
   },
   {
@@ -6327,6 +6819,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 215,
+      "max": 540
     }
   },
   {
@@ -6386,6 +6882,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
       ]
+    },
+    "portionBounds": {
+      "min": 235,
+      "max": 585
     }
   },
   {
@@ -6449,6 +6949,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Fladenbrot"
       ]
+    },
+    "portionBounds": {
+      "min": 270,
+      "max": 675
     }
   },
   {
@@ -6502,6 +7006,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 355,
+      "max": 885
     }
   },
   {
@@ -6558,6 +7066,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 190,
+      "max": 480
     }
   },
   {
@@ -6616,6 +7128,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon, Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 380,
+      "max": 945
     }
   },
   {
@@ -6664,6 +7180,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella"
       ]
+    },
+    "portionBounds": {
+      "min": 190,
+      "max": 480
     }
   },
   {
@@ -6728,6 +7248,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 245,
+      "max": 615
     }
   },
   {
@@ -6781,6 +7305,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
       ]
+    },
+    "portionBounds": {
+      "min": 175,
+      "max": 435
     }
   },
   {
@@ -6849,6 +7377,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
       ]
+    },
+    "portionBounds": {
+      "min": 350,
+      "max": 870
     }
   },
   {
@@ -6908,6 +7440,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 205,
+      "max": 510
     }
   },
   {
@@ -6951,6 +7487,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 70,
+      "max": 215
     }
   },
   {
@@ -6988,6 +7528,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -7031,6 +7575,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -7075,6 +7623,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Vollkornteigwaren (trocken)"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7119,6 +7671,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 90,
+      "max": 315
     }
   },
   {
@@ -7164,6 +7720,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 80,
+      "max": 235
     }
   },
   {
@@ -7211,6 +7771,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 180
     }
   },
   {
@@ -7254,6 +7818,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -7298,6 +7866,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -7346,6 +7918,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 40,
+      "max": 200
     }
   },
   {
@@ -7390,6 +7966,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -7434,6 +8014,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 10,
+      "max": 40
     }
   },
   {
@@ -7472,6 +8056,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -7516,6 +8104,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -7560,6 +8152,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7604,6 +8200,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7648,6 +8248,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7692,6 +8296,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7736,6 +8344,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7780,6 +8392,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7824,6 +8440,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7868,6 +8488,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7912,6 +8536,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -7956,6 +8584,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8000,6 +8632,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8044,6 +8680,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8088,6 +8728,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 125,
+      "max": 440
     }
   },
   {
@@ -8132,6 +8776,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 125,
+      "max": 440
     }
   },
   {
@@ -8176,6 +8824,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8222,6 +8874,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Soba (trocken)"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8266,6 +8922,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8305,6 +8965,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8338,6 +9002,10 @@
       "notes": [
         "Importware ohne Schweizer Saisonzuordnung"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8371,6 +9039,10 @@
       "notes": [
         "Importware ohne Schweizer Saisonzuordnung"
       ]
+    },
+    "portionBounds": {
+      "min": 100,
+      "max": 350
     }
   },
   {
@@ -8419,6 +9091,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 85,
+      "max": 250
     }
   },
   {
@@ -8467,6 +9143,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 85,
+      "max": 250
     }
   },
   {
@@ -8515,6 +9195,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 85,
+      "max": 250
     }
   },
   {
@@ -8550,6 +9234,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8594,6 +9282,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8638,6 +9330,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8682,6 +9378,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8726,6 +9426,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8770,6 +9474,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8811,6 +9519,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 85,
+      "max": 250
     }
   },
   {
@@ -8856,6 +9568,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 85,
+      "max": 250
     }
   },
   {
@@ -8901,6 +9617,10 @@
       ],
       "diet": [],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 85,
+      "max": 250
     }
   },
   {
@@ -8944,6 +9664,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -8987,6 +9711,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -9022,6 +9750,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9061,6 +9793,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9099,6 +9835,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9138,6 +9878,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9175,6 +9919,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9219,6 +9967,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9252,6 +10004,10 @@
       "notes": [
         "Importware ohne Schweizer Saisonzuordnung"
       ]
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9289,6 +10045,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 60,
+      "max": 300
     }
   },
   {
@@ -9322,6 +10082,10 @@
       "notes": [
         "Importware ohne Schweizer Saisonzuordnung"
       ]
+    },
+    "portionBounds": {
+      "min": 30,
+      "max": 120
     }
   },
   {
@@ -9366,6 +10130,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 10,
+      "max": 30
     }
   },
   {
@@ -9410,6 +10178,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 5,
+      "max": 15
     }
   },
   {
@@ -9454,6 +10226,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 5,
+      "max": 15
     }
   },
   {
@@ -9498,6 +10274,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 5,
+      "max": 25
     }
   },
   {
@@ -9545,6 +10325,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 125,
+      "max": 440
     }
   },
   {
@@ -9592,6 +10376,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 125,
+      "max": 440
     }
   },
   {
@@ -9647,6 +10435,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   },
   {
@@ -9699,6 +10491,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 20,
+      "max": 90
     }
   },
   {
@@ -9736,6 +10532,10 @@
       "notes": [
         "Importware ohne Schweizer Saisonzuordnung"
       ]
+    },
+    "portionBounds": {
+      "min": 20,
+      "max": 100
     }
   },
   {
@@ -9786,6 +10586,10 @@
       "notes": [
         "Bei Bedarf vegetarische/vegane Produktvariante wählen: Currypaste"
       ]
+    },
+    "portionBounds": {
+      "min": 30,
+      "max": 125
     }
   },
   {
@@ -9836,6 +10640,10 @@
         "vegan"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 110,
+      "max": 385
     }
   },
   {
@@ -9887,6 +10695,10 @@
         "vegetarisch"
       ],
       "notes": []
+    },
+    "portionBounds": {
+      "min": 75,
+      "max": 260
     }
   }
 ]
