@@ -18,3 +18,6 @@ Mehrfachauswahl innerhalb jeder Reihe (ODER), zwischen Reihen UND. Saison und Er
 
 ## Version 1.0 – Mengenoptimierung
 Beim Eintritt in den Einkauf werden Mengen individuell optimiert. Modi: Ausgewogen, Nährwertoptimiert, Proportional. Fixieren schützt die jeweilige Menge auch ausserhalb des Richtbereichs. Manuelle Eingaben sind möglich; danach bei Bedarf erneut optimieren. Die Einkaufsgewichte werden aus den aktuellen Mengen berechnet. Die 203 Portionsbereiche sind heuristische Richtwerte aus Standardportion und Lebensmittelgruppe, keine individuell validierten Ernährungsempfehlungen. Die Optimierung verwendet gewichtete quadratische Abweichungen ausserhalb der Toleranzbereiche und eine Strafe für Abweichungen von Standardportionen. Sie garantiert keine exakte Zielerreichung. Individuelle Mengen werden auf 5 g gerundet (fixierte Mengen bleiben exakt); die Bewertung erfolgt nach Rundung. Makroanteile beziehen sich auf KH/Protein/Fett-Energie, Gesamtenergie enthält auch Ballaststoffe. Alles läuft lokal und offline. Der Speicherschlüssel bleibt unverändert.
+
+## Version 1.1
+Engere Portionsrichtbereiche; exaktes Kalorienziel (sofern mit fixierten Mengen möglich), keine Standardportionsstrafe. Bei unvereinbaren Grenzen werden diese gelockert und Abweichungen angezeigt.

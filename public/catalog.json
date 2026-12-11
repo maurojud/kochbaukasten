@@ -45,8 +45,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 440
+      "min": 175,
+      "max": 325
     }
   },
   {
@@ -95,8 +95,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -145,8 +145,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -191,8 +191,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -241,8 +241,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -294,8 +294,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -344,8 +344,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -399,8 +399,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -448,8 +448,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -505,8 +505,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -558,8 +558,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -615,8 +615,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -674,8 +674,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -724,8 +724,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -777,8 +777,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -834,8 +834,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -913,8 +913,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -966,8 +966,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1015,8 +1015,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1064,8 +1064,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1119,8 +1119,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1174,8 +1174,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1223,8 +1223,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1280,8 +1280,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1335,8 +1335,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1390,8 +1390,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1442,8 +1442,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1497,8 +1497,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1550,8 +1550,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -1604,8 +1604,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1654,8 +1654,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1708,8 +1708,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1762,8 +1762,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1819,8 +1819,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1869,8 +1869,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1919,8 +1919,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -1980,8 +1980,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2030,8 +2030,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2084,8 +2084,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2145,8 +2145,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2199,8 +2199,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2248,8 +2248,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2297,8 +2297,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 150
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2350,8 +2350,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2400,8 +2400,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2453,8 +2453,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 50,
-      "max": 175
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2508,8 +2508,8 @@
       ]
     },
     "portionBounds": {
-      "min": 40,
-      "max": 150
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -2565,8 +2565,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -2622,8 +2622,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -2672,8 +2672,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -2729,8 +2729,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -2778,8 +2778,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 210
+      "min": 70,
+      "max": 170
     }
   },
   {
@@ -2833,8 +2833,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -2882,8 +2882,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 80,
-      "max": 300
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -2939,8 +2939,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 80,
-      "max": 300
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -3002,8 +3002,8 @@
       ]
     },
     "portionBounds": {
-      "min": 80,
-      "max": 300
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -3065,8 +3065,8 @@
       ]
     },
     "portionBounds": {
-      "min": 80,
-      "max": 300
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -3122,8 +3122,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3175,8 +3175,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3238,8 +3238,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3297,8 +3297,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3357,8 +3357,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3412,8 +3412,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3465,8 +3465,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3518,8 +3518,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3571,8 +3571,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -3623,8 +3623,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -3679,8 +3679,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -3738,8 +3738,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -3789,8 +3789,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -3843,8 +3843,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -3902,8 +3902,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -3954,8 +3954,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4002,8 +4002,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4051,8 +4051,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4105,8 +4105,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 210
+      "min": 70,
+      "max": 170
     }
   },
   {
@@ -4162,8 +4162,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4220,8 +4220,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4272,8 +4272,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4329,8 +4329,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4390,8 +4390,8 @@
       ]
     },
     "portionBounds": {
-      "min": 60,
-      "max": 210
+      "min": 70,
+      "max": 170
     }
   },
   {
@@ -4447,8 +4447,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4490,8 +4490,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4551,8 +4551,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4612,8 +4612,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4681,8 +4681,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4728,8 +4728,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4771,8 +4771,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4828,8 +4828,8 @@
       ]
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4879,8 +4879,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -4931,8 +4931,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 30,
-      "max": 145
+      "min": 60,
+      "max": 100
     }
   },
   {
@@ -4982,8 +4982,8 @@
       ]
     },
     "portionBounds": {
-      "min": 20,
-      "max": 90
+      "min": 30,
+      "max": 70
     }
   },
   {
@@ -5039,8 +5039,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 30,
-      "max": 145
+      "min": 60,
+      "max": 100
     }
   },
   {
@@ -5092,8 +5092,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5151,8 +5151,8 @@
       ]
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5210,8 +5210,8 @@
       ]
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5259,8 +5259,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5314,8 +5314,8 @@
       ]
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5468,8 +5468,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 40
+      "min": 15,
+      "max": 35
     }
   },
   {
@@ -5565,8 +5565,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5613,8 +5613,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5665,8 +5665,8 @@
       ]
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5719,8 +5719,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 25,
-      "max": 110
+      "min": 40,
+      "max": 80
     }
   },
   {
@@ -5781,8 +5781,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 20,
-      "max": 90
+      "min": 30,
+      "max": 70
     }
   },
   {
@@ -5835,8 +5835,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 270,
-      "max": 675
+      "min": 375,
+      "max": 525
     }
   },
   {
@@ -5902,8 +5902,8 @@
       ]
     },
     "portionBounds": {
-      "min": 215,
-      "max": 540
+      "min": 285,
+      "max": 435
     }
   },
   {
@@ -5969,8 +5969,8 @@
       ]
     },
     "portionBounds": {
-      "min": 300,
-      "max": 750
+      "min": 425,
+      "max": 575
     }
   },
   {
@@ -6032,8 +6032,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 220,
-      "max": 555
+      "min": 295,
+      "max": 445
     }
   },
   {
@@ -6095,8 +6095,8 @@
       ]
     },
     "portionBounds": {
-      "min": 200,
-      "max": 495
+      "min": 255,
+      "max": 405
     }
   },
   {
@@ -6162,8 +6162,8 @@
       ]
     },
     "portionBounds": {
-      "min": 270,
-      "max": 675
+      "min": 375,
+      "max": 525
     }
   },
   {
@@ -6213,8 +6213,8 @@
       ]
     },
     "portionBounds": {
-      "min": 160,
-      "max": 405
+      "min": 195,
+      "max": 345
     }
   },
   {
@@ -6270,8 +6270,8 @@
       ]
     },
     "portionBounds": {
-      "min": 185,
-      "max": 465
+      "min": 235,
+      "max": 385
     }
   },
   {
@@ -6335,8 +6335,8 @@
       ]
     },
     "portionBounds": {
-      "min": 300,
-      "max": 750
+      "min": 425,
+      "max": 575
     }
   },
   {
@@ -6392,8 +6392,8 @@
       ]
     },
     "portionBounds": {
-      "min": 295,
-      "max": 735
+      "min": 415,
+      "max": 565
     }
   },
   {
@@ -6451,8 +6451,8 @@
       ]
     },
     "portionBounds": {
-      "min": 180,
-      "max": 450
+      "min": 225,
+      "max": 375
     }
   },
   {
@@ -6520,8 +6520,8 @@
       ]
     },
     "portionBounds": {
-      "min": 250,
-      "max": 630
+      "min": 345,
+      "max": 495
     }
   },
   {
@@ -6584,8 +6584,8 @@
       ]
     },
     "portionBounds": {
-      "min": 240,
-      "max": 600
+      "min": 325,
+      "max": 475
     }
   },
   {
@@ -6635,8 +6635,8 @@
       ]
     },
     "portionBounds": {
-      "min": 190,
-      "max": 480
+      "min": 245,
+      "max": 395
     }
   },
   {
@@ -6693,8 +6693,8 @@
       ]
     },
     "portionBounds": {
-      "min": 275,
-      "max": 690
+      "min": 385,
+      "max": 535
     }
   },
   {
@@ -6756,8 +6756,8 @@
       ]
     },
     "portionBounds": {
-      "min": 260,
-      "max": 645
+      "min": 355,
+      "max": 505
     }
   },
   {
@@ -6821,8 +6821,8 @@
       ]
     },
     "portionBounds": {
-      "min": 215,
-      "max": 540
+      "min": 285,
+      "max": 435
     }
   },
   {
@@ -6884,8 +6884,8 @@
       ]
     },
     "portionBounds": {
-      "min": 235,
-      "max": 585
+      "min": 315,
+      "max": 465
     }
   },
   {
@@ -6951,8 +6951,8 @@
       ]
     },
     "portionBounds": {
-      "min": 270,
-      "max": 675
+      "min": 375,
+      "max": 525
     }
   },
   {
@@ -7008,8 +7008,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 355,
-      "max": 885
+      "min": 515,
+      "max": 665
     }
   },
   {
@@ -7068,8 +7068,8 @@
       ]
     },
     "portionBounds": {
-      "min": 190,
-      "max": 480
+      "min": 245,
+      "max": 395
     }
   },
   {
@@ -7130,8 +7130,8 @@
       ]
     },
     "portionBounds": {
-      "min": 380,
-      "max": 945
+      "min": 555,
+      "max": 705
     }
   },
   {
@@ -7182,8 +7182,8 @@
       ]
     },
     "portionBounds": {
-      "min": 190,
-      "max": 480
+      "min": 245,
+      "max": 395
     }
   },
   {
@@ -7250,8 +7250,8 @@
       ]
     },
     "portionBounds": {
-      "min": 245,
-      "max": 615
+      "min": 335,
+      "max": 485
     }
   },
   {
@@ -7307,8 +7307,8 @@
       ]
     },
     "portionBounds": {
-      "min": 175,
-      "max": 435
+      "min": 215,
+      "max": 365
     }
   },
   {
@@ -7379,8 +7379,8 @@
       ]
     },
     "portionBounds": {
-      "min": 350,
-      "max": 870
+      "min": 505,
+      "max": 655
     }
   },
   {
@@ -7442,8 +7442,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 205,
-      "max": 510
+      "min": 265,
+      "max": 415
     }
   },
   {
@@ -7490,7 +7490,7 @@
     },
     "portionBounds": {
       "min": 70,
-      "max": 215
+      "max": 170
     }
   },
   {
@@ -7530,8 +7530,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -7577,8 +7577,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -7625,8 +7625,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -7673,8 +7673,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 315
+      "min": 105,
+      "max": 255
     }
   },
   {
@@ -7723,7 +7723,7 @@
     },
     "portionBounds": {
       "min": 80,
-      "max": 235
+      "max": 180
     }
   },
   {
@@ -7773,8 +7773,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 180
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -7820,8 +7820,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -7868,8 +7868,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -7920,8 +7920,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 200
+      "min": 70,
+      "max": 130
     }
   },
   {
@@ -7968,8 +7968,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -8016,8 +8016,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 40
+      "min": 15,
+      "max": 35
     }
   },
   {
@@ -8058,8 +8058,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -8106,8 +8106,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -8154,8 +8154,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8202,8 +8202,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8250,8 +8250,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8298,8 +8298,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8346,8 +8346,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8394,8 +8394,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8442,8 +8442,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8490,8 +8490,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8538,8 +8538,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8586,8 +8586,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -8634,8 +8634,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -8682,8 +8682,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8730,8 +8730,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 440
+      "min": 200,
+      "max": 300
     }
   },
   {
@@ -8778,8 +8778,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 440
+      "min": 200,
+      "max": 300
     }
   },
   {
@@ -8826,8 +8826,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8876,8 +8876,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8924,8 +8924,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 150,
+      "max": 250
     }
   },
   {
@@ -8967,8 +8967,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -9004,8 +9004,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -9041,8 +9041,8 @@
       ]
     },
     "portionBounds": {
-      "min": 100,
-      "max": 350
+      "min": 125,
+      "max": 275
     }
   },
   {
@@ -9093,8 +9093,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 85,
-      "max": 250
+      "min": 90,
+      "max": 190
     }
   },
   {
@@ -9145,8 +9145,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 85,
-      "max": 250
+      "min": 90,
+      "max": 190
     }
   },
   {
@@ -9197,8 +9197,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 85,
-      "max": 250
+      "min": 90,
+      "max": 190
     }
   },
   {
@@ -9236,8 +9236,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9284,8 +9284,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9332,8 +9332,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9380,8 +9380,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9428,8 +9428,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9476,8 +9476,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9521,8 +9521,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 85,
-      "max": 250
+      "min": 90,
+      "max": 190
     }
   },
   {
@@ -9570,8 +9570,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 85,
-      "max": 250
+      "min": 90,
+      "max": 190
     }
   },
   {
@@ -9619,8 +9619,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 85,
-      "max": 250
+      "min": 90,
+      "max": 190
     }
   },
   {
@@ -9666,8 +9666,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9713,8 +9713,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9752,8 +9752,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9795,8 +9795,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9837,8 +9837,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9880,8 +9880,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9921,8 +9921,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -9969,8 +9969,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -10006,8 +10006,8 @@
       ]
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -10047,8 +10047,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 300
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -10084,8 +10084,8 @@
       ]
     },
     "portionBounds": {
-      "min": 30,
-      "max": 120
+      "min": 60,
+      "max": 100
     }
   },
   {
@@ -10276,8 +10276,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 5,
-      "max": 25
+      "min": 10,
+      "max": 20
     }
   },
   {
@@ -10327,8 +10327,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 440
+      "min": 200,
+      "max": 300
     }
   },
   {
@@ -10378,8 +10378,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 440
+      "min": 200,
+      "max": 300
     }
   },
   {
@@ -10437,8 +10437,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   },
   {
@@ -10493,8 +10493,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 20,
-      "max": 90
+      "min": 30,
+      "max": 70
     }
   },
   {
@@ -10534,8 +10534,8 @@
       ]
     },
     "portionBounds": {
-      "min": 20,
-      "max": 100
+      "min": 35,
+      "max": 75
     }
   },
   {
@@ -10588,8 +10588,8 @@
       ]
     },
     "portionBounds": {
-      "min": 30,
-      "max": 125
+      "min": 50,
+      "max": 90
     }
   },
   {
@@ -10642,8 +10642,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 110,
-      "max": 385
+      "min": 170,
+      "max": 270
     }
   },
   {
@@ -10697,8 +10697,8 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 75,
-      "max": 260
+      "min": 100,
+      "max": 200
     }
   }
 ]
