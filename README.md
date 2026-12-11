@@ -27,3 +27,9 @@ Beim Eintritt in den Einkauf werden Mengen individuell optimiert. Modi: Ausgewog
 
 ## Version 1.1
 Engere Portionsrichtbereiche; exaktes Kalorienziel (sofern mit fixierten Mengen möglich), keine Standardportionsstrafe. Bei unvereinbaren Grenzen werden diese gelockert und Abweichungen angezeigt.
+
+### Version 1.3
+Die manuelle Optimierung startet mit Standardportionen. Referenzmengen werden innerhalb der Portionsgrenzen optimiert; anschliessend werden alle freien Mengen gemeinsam ohne Portionsgrenzen auf das Energieziel skaliert. Fixierte Mengen bleiben unverändert. Bei fixierten Mengen berücksichtigt die Zielfunktion deren Beitrag nach Skalierung; Ballaststoffe werden ebenfalls auf die endgültige Portion bezogen.
+
+### Version 1.4
+Referenzgrenzen nach Lebensmittelgruppe angepasst (Beilagen ±30 %, max. 100–150 g Spannweite; Protein ±35 %, max. 100 g; Gemüse ±40 %, max. 100 g; Saucen ±25 %, max. 30 g; Extras ±20 %, max. 40 g). Bei mehreren Bausteinen einer Hauptgruppe werden die Referenzportionen und Grenzen durch deren Anzahl geteilt. Fixierte Mengen bleiben unverändert. Extras und vollständige Menüs werden nicht geteilt. Abschliessende Kalorienskalierung bleibt unbeschränkt. Grenzen sind heuristische Richtwerte.

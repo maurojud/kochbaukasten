@@ -47,7 +47,8 @@
     "portionBounds": {
       "min": 175,
       "max": 325
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 2,
@@ -95,9 +96,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 3,
@@ -145,9 +147,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 4,
@@ -191,9 +194,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 5,
@@ -241,9 +245,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 6,
@@ -294,9 +299,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 7,
@@ -344,9 +350,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 8,
@@ -399,9 +406,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 9,
@@ -448,9 +456,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 10,
@@ -505,9 +514,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 11,
@@ -558,9 +568,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 12,
@@ -615,9 +626,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 13,
@@ -674,9 +686,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 14,
@@ -724,9 +737,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 15,
@@ -777,9 +791,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 16,
@@ -834,9 +849,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 17,
@@ -915,7 +931,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 18,
@@ -968,7 +985,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 19,
@@ -1017,7 +1035,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 20,
@@ -1066,7 +1085,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 21,
@@ -1121,7 +1141,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 22,
@@ -1176,7 +1197,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 23,
@@ -1225,7 +1247,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 24,
@@ -1282,7 +1305,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 25,
@@ -1337,7 +1361,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 26,
@@ -1392,7 +1417,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 27,
@@ -1444,7 +1470,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 28,
@@ -1499,7 +1526,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 29,
@@ -1552,7 +1580,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 30,
@@ -1606,7 +1635,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 31,
@@ -1656,7 +1686,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 32,
@@ -1710,7 +1741,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 33,
@@ -1764,7 +1796,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 34,
@@ -1821,7 +1854,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 35,
@@ -1871,7 +1905,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 36,
@@ -1921,7 +1956,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 37,
@@ -1982,7 +2018,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 38,
@@ -2032,7 +2069,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 39,
@@ -2086,7 +2124,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 40,
@@ -2147,7 +2186,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 41,
@@ -2201,7 +2241,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 42,
@@ -2250,7 +2291,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 43,
@@ -2299,7 +2341,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 44,
@@ -2352,7 +2395,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 45,
@@ -2402,7 +2446,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 46,
@@ -2455,7 +2500,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 47,
@@ -2510,7 +2556,8 @@
     "portionBounds": {
       "min": 70,
       "max": 130
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 48,
@@ -2567,7 +2614,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 49,
@@ -2624,7 +2672,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 50,
@@ -2674,7 +2723,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 51,
@@ -2731,7 +2781,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 52,
@@ -2778,9 +2829,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 70,
-      "max": 170
-    }
+      "min": 78,
+      "max": 162
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 53,
@@ -2835,7 +2887,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 54,
@@ -2884,7 +2937,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 55,
@@ -2941,7 +2995,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 56,
@@ -3004,7 +3059,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 57,
@@ -3067,7 +3123,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 58,
@@ -3122,9 +3179,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 59,
@@ -3175,9 +3233,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 60,
@@ -3238,9 +3297,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 61,
@@ -3297,9 +3357,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 62,
@@ -3357,9 +3418,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 63,
@@ -3412,9 +3474,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 64,
@@ -3465,9 +3528,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 65,
@@ -3518,9 +3582,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 66,
@@ -3571,9 +3636,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 67,
@@ -3625,7 +3691,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 68,
@@ -3681,7 +3748,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 69,
@@ -3740,7 +3808,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 70,
@@ -3791,7 +3860,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 71,
@@ -3845,7 +3915,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 72,
@@ -3904,7 +3975,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 73,
@@ -3956,7 +4028,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 74,
@@ -4004,7 +4077,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 75,
@@ -4053,7 +4127,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 76,
@@ -4105,9 +4180,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 70,
-      "max": 170
-    }
+      "min": 78,
+      "max": 162
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 77,
@@ -4164,7 +4240,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 78,
@@ -4222,7 +4299,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 79,
@@ -4274,7 +4352,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 80,
@@ -4331,7 +4410,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 81,
@@ -4390,9 +4470,10 @@
       ]
     },
     "portionBounds": {
-      "min": 70,
-      "max": 170
-    }
+      "min": 78,
+      "max": 162
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 82,
@@ -4449,7 +4530,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 83,
@@ -4492,7 +4574,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 84,
@@ -4553,7 +4636,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 85,
@@ -4614,7 +4698,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 86,
@@ -4683,7 +4768,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 87,
@@ -4730,7 +4816,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 88,
@@ -4773,7 +4860,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 89,
@@ -4830,7 +4918,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 90,
@@ -4881,7 +4970,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 91,
@@ -4931,9 +5021,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 100
-    }
+      "min": 65,
+      "max": 95
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 92,
@@ -4982,9 +5073,10 @@
       ]
     },
     "portionBounds": {
-      "min": 30,
-      "max": 70
-    }
+      "min": 38,
+      "max": 62
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 93,
@@ -5039,9 +5131,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 60,
-      "max": 100
-    }
+      "min": 65,
+      "max": 95
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 94,
@@ -5092,9 +5185,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 95,
@@ -5151,9 +5245,10 @@
       ]
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 96,
@@ -5210,9 +5305,10 @@
       ]
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 97,
@@ -5259,9 +5355,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 98,
@@ -5314,9 +5411,10 @@
       ]
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 99,
@@ -5363,9 +5461,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 30
-    }
+      "min": 15,
+      "max": 25
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 100,
@@ -5416,9 +5515,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 30
-    }
+      "min": 15,
+      "max": 25
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 101,
@@ -5468,9 +5568,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 15,
-      "max": 35
-    }
+      "min": 19,
+      "max": 31
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 102,
@@ -5512,9 +5613,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 30
-    }
+      "min": 15,
+      "max": 25
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 103,
@@ -5565,9 +5667,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 104,
@@ -5613,9 +5716,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 105,
@@ -5665,9 +5769,10 @@
       ]
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 106,
@@ -5719,9 +5824,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 40,
-      "max": 80
-    }
+      "min": 45,
+      "max": 75
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 107,
@@ -5781,9 +5887,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 30,
-      "max": 70
-    }
+      "min": 38,
+      "max": 62
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 108,
@@ -5837,7 +5944,8 @@
     "portionBounds": {
       "min": 375,
       "max": 525
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 109,
@@ -5902,9 +6010,10 @@
       ]
     },
     "portionBounds": {
-      "min": 285,
-      "max": 435
-    }
+      "min": 288,
+      "max": 432
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 110,
@@ -5971,7 +6080,8 @@
     "portionBounds": {
       "min": 425,
       "max": 575
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 111,
@@ -6032,9 +6142,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 295,
-      "max": 445
-    }
+      "min": 296,
+      "max": 444
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 112,
@@ -6095,9 +6206,10 @@
       ]
     },
     "portionBounds": {
-      "min": 255,
-      "max": 405
-    }
+      "min": 264,
+      "max": 396
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 113,
@@ -6164,7 +6276,8 @@
     "portionBounds": {
       "min": 375,
       "max": 525
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 114,
@@ -6213,9 +6326,10 @@
       ]
     },
     "portionBounds": {
-      "min": 195,
-      "max": 345
-    }
+      "min": 216,
+      "max": 324
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 115,
@@ -6270,9 +6384,10 @@
       ]
     },
     "portionBounds": {
-      "min": 235,
-      "max": 385
-    }
+      "min": 248,
+      "max": 372
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 116,
@@ -6337,7 +6452,8 @@
     "portionBounds": {
       "min": 425,
       "max": 575
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 117,
@@ -6394,7 +6510,8 @@
     "portionBounds": {
       "min": 415,
       "max": 565
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 118,
@@ -6451,9 +6568,10 @@
       ]
     },
     "portionBounds": {
-      "min": 225,
-      "max": 375
-    }
+      "min": 240,
+      "max": 360
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 119,
@@ -6522,7 +6640,8 @@
     "portionBounds": {
       "min": 345,
       "max": 495
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 120,
@@ -6586,7 +6705,8 @@
     "portionBounds": {
       "min": 325,
       "max": 475
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 121,
@@ -6635,9 +6755,10 @@
       ]
     },
     "portionBounds": {
-      "min": 245,
-      "max": 395
-    }
+      "min": 256,
+      "max": 384
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 122,
@@ -6695,7 +6816,8 @@
     "portionBounds": {
       "min": 385,
       "max": 535
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 123,
@@ -6758,7 +6880,8 @@
     "portionBounds": {
       "min": 355,
       "max": 505
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 124,
@@ -6821,9 +6944,10 @@
       ]
     },
     "portionBounds": {
-      "min": 285,
-      "max": 435
-    }
+      "min": 288,
+      "max": 432
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 125,
@@ -6886,7 +7010,8 @@
     "portionBounds": {
       "min": 315,
       "max": 465
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 126,
@@ -6953,7 +7078,8 @@
     "portionBounds": {
       "min": 375,
       "max": 525
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 127,
@@ -7010,7 +7136,8 @@
     "portionBounds": {
       "min": 515,
       "max": 665
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 128,
@@ -7068,9 +7195,10 @@
       ]
     },
     "portionBounds": {
-      "min": 245,
-      "max": 395
-    }
+      "min": 256,
+      "max": 384
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 129,
@@ -7132,7 +7260,8 @@
     "portionBounds": {
       "min": 555,
       "max": 705
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 130,
@@ -7182,9 +7311,10 @@
       ]
     },
     "portionBounds": {
-      "min": 245,
-      "max": 395
-    }
+      "min": 256,
+      "max": 384
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 131,
@@ -7252,7 +7382,8 @@
     "portionBounds": {
       "min": 335,
       "max": 485
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 132,
@@ -7307,9 +7438,10 @@
       ]
     },
     "portionBounds": {
-      "min": 215,
-      "max": 365
-    }
+      "min": 232,
+      "max": 348
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 133,
@@ -7381,7 +7513,8 @@
     "portionBounds": {
       "min": 505,
       "max": 655
-    }
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 134,
@@ -7442,9 +7575,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 265,
-      "max": 415
-    }
+      "min": 272,
+      "max": 408
+    },
+    "portionGroup": "meal"
   },
   {
     "id": 135,
@@ -7489,9 +7623,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 70,
-      "max": 170
-    }
+      "min": 78,
+      "max": 162
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 136,
@@ -7532,7 +7667,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 137,
@@ -7579,7 +7715,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 138,
@@ -7627,7 +7764,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 139,
@@ -7673,9 +7811,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 105,
-      "max": 255
-    }
+      "min": 130,
+      "max": 230
+    },
+    "portionGroup": "side"
   },
   {
     "id": 140,
@@ -7722,9 +7861,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 80,
-      "max": 180
-    }
+      "min": 84,
+      "max": 176
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 141,
@@ -7773,9 +7913,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 70,
-      "max": 130
-    }
+      "min": 65,
+      "max": 135
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 142,
@@ -7822,7 +7963,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 143,
@@ -7870,7 +8012,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 144,
@@ -7920,9 +8063,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 70,
-      "max": 130
-    }
+      "min": 60,
+      "max": 140
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 145,
@@ -7970,7 +8114,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 146,
@@ -8016,9 +8161,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 15,
-      "max": 35
-    }
+      "min": 20,
+      "max": 30
+    },
+    "portionGroup": "extra"
   },
   {
     "id": 147,
@@ -8060,7 +8206,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 148,
@@ -8108,7 +8255,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 149,
@@ -8156,7 +8304,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 150,
@@ -8204,7 +8353,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 151,
@@ -8252,7 +8402,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 152,
@@ -8300,7 +8451,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 153,
@@ -8348,7 +8500,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 154,
@@ -8396,7 +8549,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 155,
@@ -8444,7 +8598,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 156,
@@ -8492,7 +8647,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 157,
@@ -8540,7 +8696,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 158,
@@ -8586,9 +8743,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 159,
@@ -8634,9 +8792,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side"
   },
   {
     "id": 160,
@@ -8684,7 +8843,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 161,
@@ -8732,7 +8892,8 @@
     "portionBounds": {
       "min": 200,
       "max": 300
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 162,
@@ -8780,7 +8941,8 @@
     "portionBounds": {
       "min": 200,
       "max": 300
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 163,
@@ -8828,7 +8990,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 164,
@@ -8878,7 +9041,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 165,
@@ -8926,7 +9090,8 @@
     "portionBounds": {
       "min": 150,
       "max": 250
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 166,
@@ -8967,9 +9132,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 167,
@@ -9004,9 +9170,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 168,
@@ -9041,9 +9208,10 @@
       ]
     },
     "portionBounds": {
-      "min": 125,
-      "max": 275
-    }
+      "min": 140,
+      "max": 260
+    },
+    "portionGroup": "side"
   },
   {
     "id": 169,
@@ -9093,9 +9261,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 190
-    }
+      "min": 91,
+      "max": 189
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 170,
@@ -9145,9 +9314,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 190
-    }
+      "min": 91,
+      "max": 189
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 171,
@@ -9197,9 +9367,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 190
-    }
+      "min": 91,
+      "max": 189
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 172,
@@ -9238,7 +9409,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 173,
@@ -9286,7 +9458,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 174,
@@ -9334,7 +9507,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 175,
@@ -9382,7 +9556,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 176,
@@ -9430,7 +9605,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 177,
@@ -9478,7 +9654,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 178,
@@ -9521,9 +9698,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 190
-    }
+      "min": 91,
+      "max": 189
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 179,
@@ -9570,9 +9748,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 190
-    }
+      "min": 91,
+      "max": 189
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 180,
@@ -9619,9 +9798,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 90,
-      "max": 190
-    }
+      "min": 91,
+      "max": 189
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 181,
@@ -9668,7 +9848,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 182,
@@ -9715,7 +9896,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 183,
@@ -9754,7 +9936,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 184,
@@ -9797,7 +9980,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 185,
@@ -9839,7 +10023,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 186,
@@ -9882,7 +10067,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 187,
@@ -9923,7 +10109,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 188,
@@ -9971,7 +10158,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 189,
@@ -10008,7 +10196,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 190,
@@ -10049,7 +10238,8 @@
     "portionBounds": {
       "min": 100,
       "max": 200
-    }
+    },
+    "portionGroup": "vegetable"
   },
   {
     "id": 191,
@@ -10084,9 +10274,10 @@
       ]
     },
     "portionBounds": {
-      "min": 60,
-      "max": 100
-    }
+      "min": 64,
+      "max": 96
+    },
+    "portionGroup": "extra"
   },
   {
     "id": 192,
@@ -10132,9 +10323,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 30
-    }
+      "min": 16,
+      "max": 24
+    },
+    "portionGroup": "extra"
   },
   {
     "id": 193,
@@ -10180,9 +10372,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 5,
-      "max": 15
-    }
+      "min": 8,
+      "max": 12
+    },
+    "portionGroup": "extra"
   },
   {
     "id": 194,
@@ -10228,9 +10421,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 5,
-      "max": 15
-    }
+      "min": 8,
+      "max": 12
+    },
+    "portionGroup": "extra"
   },
   {
     "id": 195,
@@ -10276,9 +10470,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 10,
-      "max": 20
-    }
+      "min": 12,
+      "max": 18
+    },
+    "portionGroup": "extra"
   },
   {
     "id": 196,
@@ -10329,7 +10524,8 @@
     "portionBounds": {
       "min": 200,
       "max": 300
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 197,
@@ -10380,7 +10576,8 @@
     "portionBounds": {
       "min": 200,
       "max": 300
-    }
+    },
+    "portionGroup": "side"
   },
   {
     "id": 198,
@@ -10437,9 +10634,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 200
-    }
+      "min": 105,
+      "max": 195
+    },
+    "portionGroup": "side"
   },
   {
     "id": 199,
@@ -10493,9 +10691,10 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 30,
-      "max": 70
-    }
+      "min": 38,
+      "max": 62
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 200,
@@ -10534,9 +10733,10 @@
       ]
     },
     "portionBounds": {
-      "min": 35,
-      "max": 75
-    }
+      "min": 41,
+      "max": 69
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 201,
@@ -10588,9 +10788,10 @@
       ]
     },
     "portionBounds": {
-      "min": 50,
-      "max": 90
-    }
+      "min": 55,
+      "max": 85
+    },
+    "portionGroup": "sauce"
   },
   {
     "id": 202,
@@ -10644,7 +10845,8 @@
     "portionBounds": {
       "min": 170,
       "max": 270
-    }
+    },
+    "portionGroup": "protein"
   },
   {
     "id": 203,
@@ -10697,8 +10899,9 @@
       "notes": []
     },
     "portionBounds": {
-      "min": 100,
-      "max": 200
-    }
+      "min": 105,
+      "max": 195
+    },
+    "portionGroup": "side"
   }
 ]
