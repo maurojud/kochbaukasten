@@ -12,3 +12,6 @@ Fixierte Navigation auf Desktop und kompakte mobile Nährwertleiste (Prozent der
 
 ### Version 0.8
 Kompakte mobile Bausteinliste; Details per Antippen des Namens. Desktop und lokaler Speicher unverändert.
+
+## Version 0.9 – Filter
+Mehrfachauswahl innerhalb jeder Reihe (ODER), zwischen Reihen UND. Saison und Ernährungsart bleiben beim Schrittwechsel erhalten. Saison: Schweizer Richtwerte inklusive Lagerware; eine Jahreszeit trifft zu, wenn mindestens ein Monat passt. Aktuelle Saison verwendet den Gerätemonat. Trockenvorräte sind saisonneutral, frische Import-Hauptzutaten ohne Schweizer Saison werden bei Saisonfiltern ausgeblendet. Bei Mischrezepten zählt die gemeinsame Verfügbarkeit. Unspezifisches Gemüse saisonal wählen. Ernährungslabels gelten für Standardrezepte unter der Voraussetzung geeigneter Produktvarianten (z.B. Gemüsebouillon, Käse ohne tierisches Lab, Currypaste ohne Fisch). Parmesan ist konservativ nicht vegetarisch eingeordnet. Keine Zertifizierung. Quellen: https://www.schweizerbauern.ch/saisonkalender/ ; https://www.swissmilk.ch/de/rezepte-kochideen/saisonkalender/ ; https://www.wwf.ch/de/fruechte-und-gemueseratgeber ; https://www.swissveg.ch/de/definitionen .

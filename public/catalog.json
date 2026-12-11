@@ -22,7 +22,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 2,
@@ -47,7 +68,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 3,
@@ -72,7 +114,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 4,
@@ -93,7 +156,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 5,
@@ -118,7 +202,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 6,
@@ -147,7 +252,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 7,
@@ -172,7 +297,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 8,
@@ -201,7 +347,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 9,
@@ -226,7 +394,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 10,
@@ -259,7 +447,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 11,
@@ -288,7 +496,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 12,
@@ -321,7 +549,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 13,
@@ -354,7 +602,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 14,
@@ -379,7 +649,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 15,
@@ -408,7 +699,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 16,
@@ -441,7 +752,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 17,
@@ -496,7 +827,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 18,
@@ -525,7 +876,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 19,
@@ -550,7 +921,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 20,
@@ -575,7 +966,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 21,
@@ -604,7 +1015,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Ricotta"
+      ]
+    }
   },
   {
     "id": 22,
@@ -633,7 +1066,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Ricotta"
+      ]
+    }
   },
   {
     "id": 23,
@@ -658,7 +1113,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 24,
@@ -691,7 +1166,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Ricotta"
+      ]
+    }
   },
   {
     "id": 25,
@@ -720,7 +1215,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Altes Brot"
+      ]
+    }
   },
   {
     "id": 26,
@@ -749,7 +1266,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Altes Brot"
+      ]
+    }
   },
   {
     "id": 27,
@@ -782,7 +1321,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 28,
@@ -815,7 +1369,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 29,
@@ -844,7 +1416,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 30,
@@ -873,7 +1465,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 31,
@@ -898,7 +1511,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 32,
@@ -927,7 +1561,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 33,
@@ -956,7 +1611,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 34,
@@ -989,7 +1665,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 35,
@@ -1014,7 +1710,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 36,
@@ -1039,7 +1756,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 37,
@@ -1076,7 +1814,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 38,
@@ -1101,7 +1859,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 39,
@@ -1130,7 +1909,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 40,
@@ -1167,7 +1967,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 41,
@@ -1196,7 +2016,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 42,
@@ -1221,7 +2062,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 43,
@@ -1246,7 +2107,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 44,
@@ -1275,7 +2156,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 45,
@@ -1300,7 +2201,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 46,
@@ -1329,7 +2251,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 47,
@@ -1358,7 +2300,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
+      ]
+    }
   },
   {
     "id": 48,
@@ -1391,7 +2355,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 49,
@@ -1424,7 +2408,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 50,
@@ -1449,7 +2453,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 51,
@@ -1482,7 +2507,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 52,
@@ -1507,7 +2552,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 53,
@@ -1536,7 +2601,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Saisonales Gemüse passend zur Jahreszeit wählen"
+      ]
+    }
   },
   {
     "id": 54,
@@ -1561,7 +2648,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 55,
@@ -1594,7 +2701,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 56,
@@ -1631,7 +2758,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 57,
@@ -1668,7 +2817,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 58,
@@ -1701,7 +2872,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 59,
@@ -1730,7 +2921,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 60,
@@ -1767,7 +2978,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella, Paniermehl"
+      ]
+    }
   },
   {
     "id": 61,
@@ -1800,7 +3033,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 62,
@@ -1833,7 +3088,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 63,
@@ -1862,7 +3140,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 64,
@@ -1891,7 +3191,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 65,
@@ -1920,7 +3240,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 66,
@@ -1949,7 +3289,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 67,
@@ -1974,7 +3334,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Saisonales Gemüse passend zur Jahreszeit wählen"
+      ]
+    }
   },
   {
     "id": 68,
@@ -2003,7 +3386,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Saisonales Gemüse passend zur Jahreszeit wählen",
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 69,
@@ -2036,7 +3442,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Saisonales Gemüse passend zur Jahreszeit wählen"
+      ]
+    }
   },
   {
     "id": 70,
@@ -2069,7 +3497,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 71,
@@ -2102,7 +3544,24 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 72,
@@ -2135,7 +3594,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 73,
@@ -2168,7 +3649,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 74,
@@ -2201,7 +3697,18 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 75,
@@ -2234,7 +3741,19 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 76,
@@ -2267,7 +3786,24 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 77,
@@ -2300,7 +3836,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 78,
@@ -2333,7 +3889,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 79,
@@ -2366,7 +3943,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 80,
@@ -2399,7 +3991,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 81,
@@ -2436,7 +4048,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
+      ]
+    }
   },
   {
     "id": 82,
@@ -2469,7 +4101,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 83,
@@ -2490,7 +4142,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 84,
@@ -2527,7 +4197,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 85,
@@ -2564,7 +4254,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 86,
@@ -2609,7 +4319,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse, Paniermehl"
+      ]
+    }
   },
   {
     "id": 87,
@@ -2634,7 +4364,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 88,
@@ -2655,7 +4403,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 89,
@@ -2688,7 +4454,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
+      ]
+    }
   },
   {
     "id": 90,
@@ -2721,7 +4507,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 91,
@@ -2754,7 +4554,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 92,
@@ -2779,7 +4594,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 93,
@@ -2812,7 +4649,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 94,
@@ -2841,7 +4698,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 95,
@@ -2874,7 +4751,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 96,
@@ -2907,7 +4806,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 97,
@@ -2932,7 +4853,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 98,
@@ -2961,7 +4902,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Weisswein"
+      ]
+    }
   },
   {
     "id": 99,
@@ -2986,7 +4949,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 100,
@@ -3015,7 +4998,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 101,
@@ -3052,7 +5055,18 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 102,
@@ -3077,7 +5091,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 103,
@@ -3106,7 +5135,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 104,
@@ -3135,7 +5184,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 105,
@@ -3160,7 +5224,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Currypaste"
+      ]
+    }
   },
   {
     "id": 106,
@@ -3189,7 +5276,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 107,
@@ -3226,7 +5334,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 108,
@@ -3259,7 +5388,24 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 109,
@@ -3300,7 +5446,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bergkäse, Magronen (trocken)"
+      ]
+    }
   },
   {
     "id": 110,
@@ -3349,7 +5517,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 111,
@@ -3390,7 +5572,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 112,
@@ -3431,7 +5631,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot, Käse"
+      ]
+    }
   },
   {
     "id": 113,
@@ -3480,7 +5698,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Lasagneblätter (trocken)"
+      ]
+    }
   },
   {
     "id": 114,
@@ -3513,7 +5745,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Gnocchi"
+      ]
+    }
   },
   {
     "id": 115,
@@ -3550,7 +5796,23 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella"
+      ]
+    }
   },
   {
     "id": 116,
@@ -3591,7 +5853,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 117,
@@ -3632,7 +5914,19 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella"
+      ]
+    }
   },
   {
     "id": 118,
@@ -3665,7 +5959,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 119,
@@ -3710,7 +6026,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 120,
@@ -3747,7 +6083,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Saisonales Gemüse passend zur Jahreszeit wählen",
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse, Wähenteig"
+      ]
+    }
   },
   {
     "id": 121,
@@ -3780,7 +6139,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse, Toastbrot"
+      ]
+    }
   },
   {
     "id": 122,
@@ -3821,7 +6194,20 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 123,
@@ -3858,7 +6244,29 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Käse"
+      ]
+    }
   },
   {
     "id": 124,
@@ -3903,7 +6311,23 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 125,
@@ -3948,7 +6372,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Paniermehl"
+      ]
+    }
   },
   {
     "id": 126,
@@ -3997,7 +6435,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Fladenbrot"
+      ]
+    }
   },
   {
     "id": 127,
@@ -4038,7 +6490,19 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 128,
@@ -4079,7 +6543,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
+      ]
+    }
   },
   {
     "id": 129,
@@ -4120,7 +6599,24 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon, Brot"
+      ]
+    }
   },
   {
     "id": 130,
@@ -4153,7 +6649,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Mozzarella"
+      ]
+    }
   },
   {
     "id": 131,
@@ -4202,7 +6713,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
+      ]
+    }
   },
   {
     "id": 132,
@@ -4239,7 +6765,23 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Brot"
+      ]
+    }
   },
   {
     "id": 133,
@@ -4284,7 +6826,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Bouillon"
+      ]
+    }
   },
   {
     "id": 134,
@@ -4329,7 +6894,21 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 135,
@@ -4354,7 +6933,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 136,
@@ -4375,7 +6972,23 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 137,
@@ -4400,7 +7013,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 138,
@@ -4421,7 +7052,30 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Vollkornteigwaren (trocken)"
+      ]
+    }
   },
   {
     "id": 139,
@@ -4444,7 +7098,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 140,
@@ -4471,7 +7146,25 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 141,
@@ -4498,7 +7191,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 142,
@@ -4521,7 +7234,27 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 143,
@@ -4544,7 +7277,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 144,
@@ -4575,7 +7329,24 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 145,
@@ -4598,7 +7369,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 146,
@@ -4621,7 +7413,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 147,
@@ -4644,7 +7457,22 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 148,
@@ -4667,7 +7495,28 @@
       ]
     ],
     "estimate": true,
-    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute"
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 149,
@@ -4690,7 +7539,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 150,
@@ -4713,7 +7583,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 151,
@@ -4736,7 +7627,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 152,
@@ -4759,7 +7671,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 153,
@@ -4782,7 +7715,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 154,
@@ -4805,7 +7759,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 155,
@@ -4828,7 +7803,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 156,
@@ -4851,7 +7847,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 157,
@@ -4874,7 +7891,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 158,
@@ -4897,7 +7935,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Reis"
+    "filter": "Reis",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 159,
@@ -4920,7 +7979,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Reis"
+    "filter": "Reis",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 160,
@@ -4943,7 +8023,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 161,
@@ -4966,7 +8067,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Hafer & Griess"
+    "filter": "Hafer & Griess",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 162,
@@ -4989,7 +8111,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Hafer & Griess"
+    "filter": "Hafer & Griess",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 163,
@@ -5012,7 +8155,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Teigwaren & Knödel"
+    "filter": "Teigwaren & Knödel",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 164,
@@ -5035,7 +8199,30 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Teigwaren & Knödel"
+    "filter": "Teigwaren & Knödel",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Soba (trocken)"
+      ]
+    }
   },
   {
     "id": 165,
@@ -5058,7 +8245,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Teigwaren & Knödel"
+    "filter": "Teigwaren & Knödel",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 166,
@@ -5081,7 +8289,23 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Kartoffeln & Wurzeln"
+    "filter": "Kartoffeln & Wurzeln",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 167,
@@ -5104,7 +8328,17 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Kartoffeln & Wurzeln"
+    "filter": "Kartoffeln & Wurzeln",
+    "filters": {
+      "months": [],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Importware ohne Schweizer Saisonzuordnung"
+      ]
+    }
   },
   {
     "id": 168,
@@ -5127,7 +8361,17 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Kartoffeln & Wurzeln"
+    "filter": "Kartoffeln & Wurzeln",
+    "filters": {
+      "months": [],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Importware ohne Schweizer Saisonzuordnung"
+      ]
+    }
   },
   {
     "id": 169,
@@ -5154,7 +8398,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Pflanzlich"
+    "filter": "Pflanzlich",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 170,
@@ -5181,7 +8446,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Pflanzlich"
+    "filter": "Pflanzlich",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 171,
@@ -5208,7 +8494,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Pflanzlich"
+    "filter": "Pflanzlich",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 172,
@@ -5231,7 +8538,19 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 173,
@@ -5254,7 +8573,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 174,
@@ -5277,7 +8617,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 175,
@@ -5300,7 +8661,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 176,
@@ -5323,7 +8705,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 177,
@@ -5346,7 +8749,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 178,
@@ -5369,7 +8793,25 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Fisch"
+    "filter": "Fisch",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 179,
@@ -5396,7 +8838,25 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Fisch"
+    "filter": "Fisch",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 180,
@@ -5423,7 +8883,25 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Fisch"
+    "filter": "Fisch",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [],
+      "notes": []
+    }
   },
   {
     "id": 181,
@@ -5446,7 +8924,27 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Eier & Käse"
+    "filter": "Eier & Käse",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 182,
@@ -5469,7 +8967,27 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Eier & Käse"
+    "filter": "Eier & Käse",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 183,
@@ -5492,7 +9010,19 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 184,
@@ -5515,7 +9045,23 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 185,
@@ -5538,7 +9084,22 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 186,
@@ -5561,7 +9122,23 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 187,
@@ -5584,7 +9161,21 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 188,
@@ -5607,7 +9198,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 189,
@@ -5630,7 +9242,17 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Importware ohne Schweizer Saisonzuordnung"
+      ]
+    }
   },
   {
     "id": 190,
@@ -5653,7 +9275,21 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Gemüse"
+    "filter": "Gemüse",
+    "filters": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 191,
@@ -5676,7 +9312,17 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Ergänzungen"
+    "filter": "Ergänzungen",
+    "filters": {
+      "months": [],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Importware ohne Schweizer Saisonzuordnung"
+      ]
+    }
   },
   {
     "id": 192,
@@ -5699,7 +9345,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Kerne & Samen"
+    "filter": "Kerne & Samen",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 193,
@@ -5722,7 +9389,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Kerne & Samen"
+    "filter": "Kerne & Samen",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 194,
@@ -5745,7 +9433,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Kerne & Samen"
+    "filter": "Kerne & Samen",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 195,
@@ -5768,7 +9477,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 3,
-    "filter": "Kerne & Samen"
+    "filter": "Kerne & Samen",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 196,
@@ -5795,7 +9525,27 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Hafer & Griess"
+    "filter": "Hafer & Griess",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 197,
@@ -5822,7 +9572,27 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Hafer & Griess"
+    "filter": "Hafer & Griess",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 198,
@@ -5857,7 +9627,27 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Hafer & Griess"
+    "filter": "Hafer & Griess",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 199,
@@ -5888,7 +9678,28 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 2,
-    "filter": "Kalte Saucen"
+    "filter": "Kalte Saucen",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 200,
@@ -5915,7 +9726,17 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 2,
-    "filter": "Kalte Saucen"
+    "filter": "Kalte Saucen",
+    "filters": {
+      "months": [],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Importware ohne Schweizer Saisonzuordnung"
+      ]
+    }
   },
   {
     "id": 201,
@@ -5942,7 +9763,30 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 2,
-    "filter": "Warme Saucen"
+    "filter": "Warme Saucen",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Currypaste"
+      ]
+    }
   },
   {
     "id": 202,
@@ -5977,7 +9821,22 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 1,
-    "filter": "Hülsenfrüchte"
+    "filter": "Hülsenfrüchte",
+    "filters": {
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": []
+    }
   },
   {
     "id": 203,
@@ -6008,6 +9867,26 @@
     "estimate": true,
     "nutrition_basis": "Standardrezept; gerundete Zutatenreferenz und angenommene Gar-Ausbeute",
     "step": 0,
-    "filter": "Getreide & Pseudogetreide"
+    "filter": "Getreide & Pseudogetreide",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch"
+      ],
+      "notes": []
+    }
   }
 ]
