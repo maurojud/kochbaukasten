@@ -1,3 +1,9 @@
+# Version 1.2
+
+Die Einkaufsübersicht übernimmt die aktuellen Mengen unverändert. Nur der Button «Nährwerte optimieren» startet die Nährwertoptimierung mit exaktem Energieziel (sofern möglich). Keine Modusauswahl. Leeren erfolgt ohne Rückfrage. Fixierungen und Portionsgrenzen bleiben erhalten.
+
+## Frühere Versionen (historisch)
+
 # Kochbaukasten 0.5
 Statische PWA ohne Backend. Persönliche Daten ausschliesslich in localStorage des jeweiligen Browserprofils und der jeweiligen Website-Adresse. Keine Synchronisierung. Backup unter Einstellungen exportieren/importieren; Browserdaten können gelöscht werden. Alte private/profile.json aus Version 0.4 kann importiert werden, niemals hochladen.
 
