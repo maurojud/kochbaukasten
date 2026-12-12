@@ -22,3 +22,4 @@ main.has-dock{padding-bottom:calc(190px + env(safe-area-inset-bottom,0px))}.desk
 .chips.seasonchips,.chips.dietchips{margin-top:-8px}.seasonchips button{background:#fff0df;border-color:#e8c39a;color:#92571e}.seasonchips button.active{background:#dc994e;border-color:#b87532;color:#39220e}.dietchips button{background:#f9e5e5;border-color:#e4b3b3;color:#943f3f}.dietchips button.active{background:#b75b5b;border-color:#a04b4b;color:white}.dietchips button[data-resetfilters]{background:transparent;color:inherit;border-color:currentColor}
 
 .optrow{padding:10px 0;border-bottom:1px solid #dce5d5}.optrow input{width:85px}.opt-ok{color:#527c32}.opt-warn{color:#a36520}button[data-lock][aria-pressed="true"]{background:#dcebc9;color:#365b22}.side button[data-lock]{font-size:11px;padding:4px}.side .line{flex-wrap:wrap}
+.allergychips button{background:#eee5f5;color:#795295;border-color:#d8c5e5}.allergychips button.active{background:#795295;color:white;border-color:#795295}

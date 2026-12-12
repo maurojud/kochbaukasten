@@ -33,3 +33,6 @@ Die manuelle Optimierung startet mit Standardportionen. Referenzmengen werden in
 
 ### Version 1.4
 Referenzgrenzen nach Lebensmittelgruppe angepasst (Beilagen ±30 %, max. 100–150 g Spannweite; Protein ±35 %, max. 100 g; Gemüse ±40 %, max. 100 g; Saucen ±25 %, max. 30 g; Extras ±20 %, max. 40 g). Bei mehreren Bausteinen einer Hauptgruppe werden die Referenzportionen und Grenzen durch deren Anzahl geteilt. Fixierte Mengen bleiben unverändert. Extras und vollständige Menüs werden nicht geteilt. Abschliessende Kalorienskalierung bleibt unbeschränkt. Grenzen sind heuristische Richtwerte.
+
+## Version 1.5
+Allergen-Ausschlussfilter (UND), über Schritte aktiv. Rezeptbasierte Kennzeichnung, unklare Zutaten werden vorsorglich ausgeschlossen. Hinweise sind keine geprüften Ersatzrezepte. Zwei separate Pasta-Alternativen mit geschätzten Nährwerten. Fruktose/Histamin sind grobe Prüfhilfen, keine medizinische Eignungsbewertung. Produktetiketten und Kreuzkontakt prüfen. Quelle: https://www.blv.admin.ch/de/lebensmitteletikette

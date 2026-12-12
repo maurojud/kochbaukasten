@@ -48,7 +48,22 @@
       "min": 175,
       "max": 325
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 2,
@@ -99,7 +114,22 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 3,
@@ -150,7 +180,22 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 4,
@@ -197,7 +242,12 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 5,
@@ -248,7 +298,22 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 6,
@@ -302,7 +367,19 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 7,
@@ -353,7 +430,22 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 8,
@@ -409,7 +501,21 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 9,
@@ -459,7 +565,19 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 10,
@@ -517,7 +635,27 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 11,
@@ -571,7 +709,18 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 12,
@@ -629,7 +778,27 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 13,
@@ -689,7 +858,32 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 14,
@@ -740,7 +934,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 15,
@@ -794,7 +993,21 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 16,
@@ -852,7 +1065,27 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 17,
@@ -932,7 +1165,23 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 18,
@@ -986,7 +1235,23 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 19,
@@ -1036,7 +1301,18 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 20,
@@ -1086,7 +1362,18 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 21,
@@ -1142,7 +1429,23 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 22,
@@ -1198,7 +1501,23 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 23,
@@ -1248,7 +1567,18 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 24,
@@ -1306,7 +1636,25 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 25,
@@ -1362,7 +1710,30 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "nuts",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 26,
@@ -1418,7 +1789,30 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "nuts",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 27,
@@ -1471,7 +1865,21 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "histamine"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 28,
@@ -1527,7 +1935,25 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 29,
@@ -1581,7 +2007,23 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 30,
@@ -1636,7 +2078,25 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 31,
@@ -1687,7 +2147,25 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 32,
@@ -1742,7 +2220,25 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 33,
@@ -1797,7 +2293,25 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 34,
@@ -1855,7 +2369,31 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 35,
@@ -1906,7 +2444,16 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 36,
@@ -1957,7 +2504,25 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 37,
@@ -2019,7 +2584,23 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 38,
@@ -2070,7 +2651,16 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 39,
@@ -2125,7 +2715,25 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 40,
@@ -2187,7 +2795,23 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 41,
@@ -2242,7 +2866,16 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 42,
@@ -2292,7 +2925,21 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 43,
@@ -2342,7 +2989,21 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 44,
@@ -2396,7 +3057,23 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 45,
@@ -2447,7 +3124,16 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 46,
@@ -2501,7 +3187,21 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 47,
@@ -2557,7 +3257,32 @@
       "min": 70,
       "max": 130
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "egg",
+        "fructose",
+        "lactose",
+        "lupin",
+        "nuts",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 48,
@@ -2615,7 +3340,31 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 49,
@@ -2673,7 +3422,31 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 50,
@@ -2724,7 +3497,22 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 51,
@@ -2782,7 +3570,23 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 52,
@@ -2832,7 +3636,25 @@
       "min": 78,
       "max": 162
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 53,
@@ -2888,7 +3710,29 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg"
+      ],
+      "check": [
+        "celery",
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 54,
@@ -2938,7 +3782,21 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 55,
@@ -2996,7 +3854,31 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 56,
@@ -3060,7 +3942,25 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 57,
@@ -3124,7 +4024,25 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 58,
@@ -3182,7 +4100,43 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 59,
@@ -3236,7 +4190,25 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 60,
@@ -3300,7 +4272,32 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 61,
@@ -3360,7 +4357,31 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 62,
@@ -3421,7 +4442,44 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "fructose",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 63,
@@ -3477,7 +4535,43 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 64,
@@ -3531,7 +4625,19 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 65,
@@ -3585,7 +4691,43 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 66,
@@ -3639,7 +4781,27 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 67,
@@ -3692,7 +4854,26 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "celery",
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 68,
@@ -3749,7 +4930,25 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 69,
@@ -3809,7 +5008,31 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "celery",
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 70,
@@ -3861,7 +5084,27 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 71,
@@ -3916,7 +5159,32 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 72,
@@ -3976,7 +5244,34 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "celery",
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen."
+    }
   },
   {
     "id": 73,
@@ -4029,7 +5324,34 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 74,
@@ -4078,7 +5400,22 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 75,
@@ -4128,7 +5465,22 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 76,
@@ -4183,7 +5535,24 @@
       "min": 78,
       "max": 162
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 77,
@@ -4241,7 +5610,29 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 78,
@@ -4300,7 +5691,27 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 79,
@@ -4353,7 +5764,22 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 80,
@@ -4411,7 +5837,27 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 81,
@@ -4473,7 +5919,34 @@
       "min": 78,
       "max": 162
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 82,
@@ -4531,7 +6004,32 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 83,
@@ -4575,7 +6073,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 84,
@@ -4637,7 +6140,32 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 85,
@@ -4699,7 +6227,32 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 86,
@@ -4769,7 +6322,40 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 87,
@@ -4817,7 +6403,22 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 88,
@@ -4861,7 +6462,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 89,
@@ -4919,7 +6525,32 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 90,
@@ -4971,7 +6602,24 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 91,
@@ -5024,7 +6672,26 @@
       "min": 65,
       "max": 95
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 92,
@@ -5076,7 +6743,43 @@
       "min": 38,
       "max": 62
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 93,
@@ -5134,7 +6837,29 @@
       "min": 65,
       "max": 95
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 94,
@@ -5188,7 +6913,21 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 95,
@@ -5248,7 +6987,23 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 96,
@@ -5308,7 +7063,45 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "fructose",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 97,
@@ -5358,7 +7151,21 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 98,
@@ -5414,7 +7221,25 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 99,
@@ -5464,7 +7289,19 @@
       "min": 15,
       "max": 25
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 100,
@@ -5518,7 +7355,21 @@
       "min": 15,
       "max": 25
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "egg",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 101,
@@ -5571,7 +7422,33 @@
       "min": 19,
       "max": 31
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk",
+        "pine"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "pine": "Pinienkerne weglassen oder geeigneten Ersatz prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 102,
@@ -5616,7 +7493,19 @@
       "min": 15,
       "max": 25
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 103,
@@ -5670,7 +7559,23 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 104,
@@ -5719,7 +7624,23 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 105,
@@ -5772,7 +7693,42 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 106,
@@ -5827,7 +7783,23 @@
       "min": 45,
       "max": 75
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "peanut",
+        "soy"
+      ],
+      "check": [
+        "gluten",
+        "histamine"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 107,
@@ -5890,7 +7862,25 @@
       "min": 38,
       "max": 62
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "sesame"
+      ],
+      "check": [
+        "fructose",
+        "nuts",
+        "peanut",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 108,
@@ -5945,7 +7935,27 @@
       "min": 375,
       "max": 525
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg"
+      ],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 109,
@@ -6013,7 +8023,27 @@
       "min": 288,
       "max": 432
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "egg",
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 110,
@@ -6081,7 +8111,34 @@
       "min": 425,
       "max": 575
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 111,
@@ -6145,7 +8202,29 @@
       "min": 296,
       "max": 444
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 112,
@@ -6209,7 +8288,34 @@
       "min": 264,
       "max": 396
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose",
+        "lupin",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 113,
@@ -6277,7 +8383,27 @@
       "min": 375,
       "max": 525
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "egg",
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 114,
@@ -6329,7 +8455,25 @@
       "min": 216,
       "max": 324
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "egg",
+        "gluten",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 115,
@@ -6387,7 +8531,33 @@
       "min": 248,
       "max": 372
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 116,
@@ -6453,7 +8623,45 @@
       "min": 425,
       "max": 575
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "fructose",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 117,
@@ -6511,7 +8719,31 @@
       "min": 415,
       "max": 565
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 118,
@@ -6571,7 +8803,31 @@
       "min": 240,
       "max": 360
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 119,
@@ -6641,7 +8897,39 @@
       "min": 345,
       "max": 495
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "histamine",
+        "lactose",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 120,
@@ -6706,7 +8994,29 @@
       "min": 325,
       "max": 475
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "fructose",
+        "gluten",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 121,
@@ -6758,7 +9068,40 @@
       "min": 256,
       "max": 384
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "egg",
+        "fructose",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mustard",
+        "nuts",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 122,
@@ -6817,7 +9160,23 @@
       "min": 385,
       "max": 535
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 123,
@@ -6881,7 +9240,23 @@
       "min": 355,
       "max": 505
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 124,
@@ -6947,7 +9322,32 @@
       "min": 288,
       "max": 432
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 125,
@@ -7011,7 +9411,36 @@
       "min": 315,
       "max": 465
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 126,
@@ -7079,7 +9508,36 @@
       "min": 375,
       "max": 525
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "egg",
+        "fructose",
+        "histamine",
+        "lactose",
+        "lupin",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 127,
@@ -7137,7 +9595,24 @@
       "min": 515,
       "max": 665
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 128,
@@ -7198,7 +9673,36 @@
       "min": 256,
       "max": 384
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "mustard"
+      ],
+      "check": [
+        "egg",
+        "fructose",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 129,
@@ -7261,7 +9765,45 @@
       "min": 555,
       "max": 705
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "fructose",
+        "histamine",
+        "lactose",
+        "lupin",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 130,
@@ -7314,7 +9856,31 @@
       "min": 256,
       "max": 384
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "lactose",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 131,
@@ -7383,7 +9949,35 @@
       "min": 335,
       "max": 485
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "egg",
+        "fish",
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "histamine",
+        "lactose",
+        "lupin",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 132,
@@ -7441,7 +10035,36 @@
       "min": 232,
       "max": 348
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "egg",
+        "fructose",
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 133,
@@ -7514,7 +10137,44 @@
       "min": 505,
       "max": 655
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "fructose",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 134,
@@ -7578,7 +10238,29 @@
       "min": 272,
       "max": 408
     },
-    "portionGroup": "meal"
+    "portionGroup": "meal",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "fructose",
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 135,
@@ -7626,7 +10308,22 @@
       "min": 78,
       "max": 162
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 136,
@@ -7668,7 +10365,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 137,
@@ -7716,7 +10418,24 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 138,
@@ -7765,7 +10484,19 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "egg"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen."
+    }
   },
   {
     "id": 139,
@@ -7814,7 +10545,12 @@
       "min": 130,
       "max": 230
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 140,
@@ -7864,7 +10600,26 @@
       "min": 84,
       "max": 176
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "fish"
+      ],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 141,
@@ -7916,7 +10671,25 @@
       "min": 65,
       "max": 135
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "egg"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 142,
@@ -7964,7 +10737,19 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 143,
@@ -8013,7 +10798,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 144,
@@ -8066,7 +10860,26 @@
       "min": 60,
       "max": 140
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 145,
@@ -8115,7 +10928,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 146,
@@ -8164,7 +10982,19 @@
       "min": 20,
       "max": 30
     },
-    "portionGroup": "extra"
+    "portionGroup": "extra",
+    "allergens": {
+      "contains": [
+        "nuts"
+      ],
+      "check": [
+        "peanut"
+      ]
+    },
+    "alternativeHints": {
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 147,
@@ -8207,7 +11037,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 148,
@@ -8256,7 +11091,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 149,
@@ -8305,7 +11149,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 150,
@@ -8354,7 +11203,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 151,
@@ -8403,7 +11261,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 152,
@@ -8452,7 +11315,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 153,
@@ -8501,7 +11369,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 154,
@@ -8550,7 +11423,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 155,
@@ -8599,7 +11477,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 156,
@@ -8648,7 +11535,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 157,
@@ -8697,7 +11593,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 158,
@@ -8746,7 +11651,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 159,
@@ -8795,7 +11705,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 160,
@@ -8844,7 +11759,12 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 161,
@@ -8893,7 +11813,16 @@
       "min": 200,
       "max": 300
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 162,
@@ -8942,7 +11871,16 @@
       "min": 200,
       "max": 300
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 163,
@@ -8991,7 +11929,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "gluten"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 164,
@@ -9042,7 +11989,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "gluten"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 165,
@@ -9091,7 +12047,16 @@
       "min": 150,
       "max": 250
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "gluten"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei."
+    }
   },
   {
     "id": 166,
@@ -9135,7 +12100,16 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 167,
@@ -9173,7 +12147,16 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 168,
@@ -9211,7 +12194,16 @@
       "min": 140,
       "max": 260
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 169,
@@ -9264,7 +12256,23 @@
       "min": 91,
       "max": 189
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "soy"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 170,
@@ -9317,7 +12325,25 @@
       "min": 91,
       "max": 189
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "soy"
+      ],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 171,
@@ -9370,7 +12396,25 @@
       "min": 91,
       "max": 189
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 172,
@@ -9410,7 +12454,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "soy"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu."
+    }
   },
   {
     "id": 173,
@@ -9459,7 +12512,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 174,
@@ -9508,7 +12570,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 175,
@@ -9557,7 +12628,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 176,
@@ -9606,7 +12686,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 177,
@@ -9655,7 +12744,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 178,
@@ -9701,7 +12799,18 @@
       "min": 91,
       "max": 189
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "fish"
+      ],
+      "check": [
+        "histamine"
+      ]
+    },
+    "alternativeHints": {
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 179,
@@ -9751,7 +12860,26 @@
       "min": 91,
       "max": 189
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "fish"
+      ],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 180,
@@ -9801,7 +12929,26 @@
       "min": 91,
       "max": 189
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "crust"
+      ],
+      "check": [
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 181,
@@ -9849,7 +12996,19 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 182,
@@ -9897,7 +13056,19 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 183,
@@ -9937,7 +13108,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 184,
@@ -9981,7 +13161,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 185,
@@ -10024,7 +13209,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 186,
@@ -10068,7 +13258,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 187,
@@ -10110,7 +13305,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 188,
@@ -10159,7 +13359,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 189,
@@ -10197,7 +13402,12 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 190,
@@ -10239,7 +13449,16 @@
       "min": 100,
       "max": 200
     },
-    "portionGroup": "vegetable"
+    "portionGroup": "vegetable",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe."
+    }
   },
   {
     "id": 191,
@@ -10277,7 +13496,18 @@
       "min": 64,
       "max": 96
     },
-    "portionGroup": "extra"
+    "portionGroup": "extra",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "histamine"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 192,
@@ -10326,7 +13556,12 @@
       "min": 16,
       "max": 24
     },
-    "portionGroup": "extra"
+    "portionGroup": "extra",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 193,
@@ -10375,7 +13610,12 @@
       "min": 8,
       "max": 12
     },
-    "portionGroup": "extra"
+    "portionGroup": "extra",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 194,
@@ -10424,7 +13664,12 @@
       "min": 8,
       "max": 12
     },
-    "portionGroup": "extra"
+    "portionGroup": "extra",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {}
   },
   {
     "id": 195,
@@ -10473,7 +13718,16 @@
       "min": 12,
       "max": 18
     },
-    "portionGroup": "extra"
+    "portionGroup": "extra",
+    "allergens": {
+      "contains": [
+        "sesame"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 196,
@@ -10525,7 +13779,21 @@
       "min": 200,
       "max": 300
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 197,
@@ -10577,7 +13845,21 @@
       "min": 200,
       "max": 300
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "gluten",
+        "milk"
+      ],
+      "check": [
+        "lactose"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen."
+    }
   },
   {
     "id": 198,
@@ -10637,7 +13919,27 @@
       "min": 105,
       "max": 195
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg",
+        "gluten"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 199,
@@ -10694,7 +13996,16 @@
       "min": 38,
       "max": 62
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [
+        "sesame"
+      ],
+      "check": []
+    },
+    "alternativeHints": {
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
   },
   {
     "id": 200,
@@ -10736,7 +14047,18 @@
       "min": 41,
       "max": 69
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "histamine"
+      ]
+    },
+    "alternativeHints": {
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 201,
@@ -10791,7 +14113,42 @@
       "min": 55,
       "max": 85
     },
-    "portionGroup": "sauce"
+    "portionGroup": "sauce",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "celery",
+        "crust",
+        "egg",
+        "fish",
+        "gluten",
+        "histamine",
+        "lactose",
+        "lupin",
+        "milk",
+        "mollusc",
+        "mustard",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy",
+        "sulfite"
+      ]
+    },
+    "alternativeHints": {
+      "gluten": "Glutenfreie Reis-/Maisteigwaren, zertifizierte glutenfreie Mehlmischung oder Maisstärke je nach Rezept. Dinkel ist nicht glutenfrei.",
+      "lactose": "Laktosefreie Milchprodukte mit gleicher Funktion wählen.",
+      "milk": "Geeigneten milchfreien Ersatz wählen; weitere Allergene prüfen.",
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "celery": "Selleriefreie Bouillon bzw. anderes Gemüse prüfen.",
+      "mustard": "Senffreie Würzung prüfen.",
+      "sulfite": "Produkt ohne zugesetzte Sulfite prüfen; Gehalt beachten.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 202,
@@ -10846,7 +14203,26 @@
       "min": 170,
       "max": 270
     },
-    "portionGroup": "protein"
+    "portionGroup": "protein",
+    "allergens": {
+      "contains": [],
+      "check": [
+        "fructose",
+        "histamine",
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen.",
+      "fructose": "Individuelle Verträglichkeit und Portionsmenge prüfen; keine pauschale Freigabe.",
+      "histamine": "Frische, Lagerung und individuelle Verträglichkeit prüfen."
+    }
   },
   {
     "id": 203,
@@ -10902,6 +14278,138 @@
       "min": 105,
       "max": 195
     },
-    "portionGroup": "side"
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [
+        "egg"
+      ],
+      "check": [
+        "nuts",
+        "peanut",
+        "sesame",
+        "soy"
+      ]
+    },
+    "alternativeHints": {
+      "egg": "Eifreie Rezeptvariante oder geeigneten Ei-Ersatz prüfen.",
+      "soy": "Sojafreie Alternative prüfen, z. B. Kichererbsen statt Tofu.",
+      "nuts": "Nussfreie Rezeptur und Zutaten prüfen.",
+      "peanut": "Erdnussfreie Rezeptur prüfen.",
+      "sesame": "Sesamfreie Rezeptur prüfen."
+    }
+  },
+  {
+    "id": 301,
+    "name": "Reis-/Maispasta (glutenfrei)",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "ingredients": "Glutenfreie Reis-/Maispasta (trocken)",
+    "portion": 200,
+    "nutrition": [
+      28,
+      2.5,
+      0.8,
+      1.2
+    ],
+    "recipe": [
+      [
+        "Glutenfreie Reis-/Maispasta (trocken)",
+        85
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Vollkornteigwaren (trocken)"
+      ]
+    },
+    "portionBounds": {
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {},
+    "step": 0,
+    "filter": "Teigwaren & Knödel",
+    "alternativeOf": 138
+  },
+  {
+    "id": 302,
+    "name": "Linsenpasta (glutenfrei)",
+    "category": "Teigwaren, Spätzli und Knödel",
+    "ingredients": "Glutenfreie Linsenpasta (trocken)",
+    "portion": 200,
+    "nutrition": [
+      19,
+      10,
+      1.2,
+      4
+    ],
+    "recipe": [
+      [
+        "Glutenfreie Linsenpasta (trocken)",
+        85
+      ]
+    ],
+    "estimate": true,
+    "nutrition_basis": "Standardrezept, geschätzte Zutatenwerte und Gar-Ausbeute",
+    "filters": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "diet": [
+        "vegetarisch",
+        "vegan"
+      ],
+      "notes": [
+        "Bei Bedarf vegetarische/vegane Produktvariante wählen: Vollkornteigwaren (trocken)"
+      ]
+    },
+    "portionBounds": {
+      "min": 150,
+      "max": 250
+    },
+    "portionGroup": "side",
+    "allergens": {
+      "contains": [],
+      "check": []
+    },
+    "alternativeHints": {},
+    "step": 0,
+    "filter": "Teigwaren & Knödel",
+    "alternativeOf": 138
   }
 ]
